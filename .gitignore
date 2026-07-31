@@ -8,5 +8,10 @@ sync/
 *.userdb/
 installation.yaml
 user.yaml
-*.custom.yaml
+#*.custom.yaml
+wanxiang_english.custom.yaml
+wanxiang_mixedcode.custom.yaml
+wanxiang_reverse.custom.yaml
 .DS_Store
+.idea
+*.gram
