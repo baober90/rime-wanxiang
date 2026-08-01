@@ -1101,6 +1101,7 @@ base:
       - xform/m̀([a-z]*)$/m$1④/
       - xlit/①②③④/7890
       - derive/^ng(\d)$/eng$1/
+      - erase/^ng(\d)$/  # 避免残留 ng 被声母 n→o 误映射为 og（与 niu 撞码）
       - xform/^n(\d)/en$1/
       - xform/^m(\d)/me$1/
       # 星辰双拼（与 double_pinyin_stars.schema.yaml 作者原版 algebra 对齐；勿对 jqxy 做 u→v）
@@ -2519,6 +2520,12 @@ reverse:
     - xform/in(?=^|$|')/<c>/
     - xform/'|<|>//
   星辰双拼:
+    - xform/^ng(?=^|$|')/eng/
+    - xform/'ng(?=^|$|')/'eng/
+    - xform/^n(?=^|$|')/en/
+    - xform/'n(?=^|$|')/'en/
+    - xform/^m(?=^|$|')/me/
+    - xform/'m(?=^|$|')/'me/
     - xform/^([nl])ue(?=^|$|')/$1ve/
     - xform/'([nl])ue(?=^|$|')/'$1ve/
     - xform/^ya/yia/
@@ -3125,6 +3132,12 @@ mixed:
   星辰双拼:
     __append:
       - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜü/aaaaooooeeeeiiiiuuuuvvvvv/
+      - xform/^ng(?=^|$|')/eng/
+      - xform/'ng(?=^|$|')/'eng/
+      - xform/^n(?=^|$|')/en/
+      - xform/'n(?=^|$|')/'en/
+      - xform/^m(?=^|$|')/me/
+      - xform/'m(?=^|$|')/'me/
       - xform/^([nl])ue(?=^|$|')/$1ve/
       - xform/'([nl])ue(?=^|$|')/'$1ve/
       - xform/^ya/yia/
