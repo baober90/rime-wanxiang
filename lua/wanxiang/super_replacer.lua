@@ -19,11 +19,19 @@ local s_upper = string.upper
 local t_sort = table.sort
 local type = type
 local tonumber = tonumber
-local DB_FORMAT_VERSION = "7"
+local DB_FORMAT_VERSION = "1"
 local MERGED_SCHEMA_IDS = {"wanxiang_pro", "wanxiang", "wanxiang_english", "wanxiang_t9"}
 local FILE_KEYS = {"files", "file"}
-local db_instances = {}
-local db_refs = {}
+local DB_POOL_KEY = "__wanxiang_super_replacer_db_pool"
+local db_pool = rawget(_G, DB_POOL_KEY)
+
+if not db_pool then
+    db_pool = {instances = {}, refs = {}}
+    rawset(_G, DB_POOL_KEY, db_pool)
+end
+
+local db_instances = db_pool.instances
+local db_refs = db_pool.refs
 local file_signature_cache = {}
 local RECORD_SEPARATOR = " \t"
 local RECORD_TAIL = "c=0 d=0 t=0"
@@ -350,6 +358,7 @@ local function fetch_aggregate(db, key)
         break
     end
 
+    -- 最后一个数据库使用者退出时由 release_db 统一强制回收。
     accessor = nil
     return value, raw_key
 end
@@ -360,9 +369,37 @@ local function update_aggregate(db, key, value)
     return db:update(key .. RECORD_SEPARATOR .. encode_record_value(value), RECORD_TAIL)
 end
 
--- 重建数据库：每个业务 key 只能出现一行，重复 key 保留第一次并跳过后续行。
+-- 给一行中的每个候选分别附加原始编码，避免多候选只标记最后一项。
+local function append_preedit(value, delimiter, original_key)
+    if not delimiter or delimiter == "" then return value end
+
+    local parts = {}
+    local count = 0
+
+    for item in s_gmatch(value, "[^\t]+") do
+        count = count + 1
+        if not s_find(item, delimiter, 1, true) then
+            item = item .. delimiter .. original_key
+        end
+        parts[count] = item
+    end
+
+    return concat(parts, "\t", 1, count)
+end
+
+-- 精确删除底层 raw key，供流式合并替换旧聚合记录。
+local function erase_raw_record(db, raw_key)
+    local raw_db = type(db) == "table" and rawget(db, "_db") or db
+    return raw_db and raw_db.erase and raw_db:erase(raw_key) or false
+end
+
+-- 重建数据库：
+-- 1. 同一原始业务 key 重复出现时仍只保留第一次；
+-- 2. 首次出现的数据库 key 立即写入；
+-- 3. T9 等转换后发生同码碰撞时，读取已写记录、合并后原位替换。
 local function rebuild(tasks, db)
-    local seen_keys = {}
+    local seen_source_keys = {}
+    local written_db_keys = {}
     local duplicate_count = 0
     local invalid_count = 0
 
@@ -376,24 +413,47 @@ local function rebuild(tasks, db)
 
                     if key and value then
                         local original_key = key
-                        if task.conversion then key = s_gsub(key, ".", task.conversion) end
-                        value = s_match(value, "^%s*(.-)%s*$")
+                        local task_mode = task.conversion and "t9" or "plain"
+                        local source_key = concat({
+                            task.prefix, task_mode, original_key
+                        }, "\0")
 
-                        if task.preedit_delim
-                            and task.preedit_delim ~= ""
-                            and not s_find(value, task.preedit_delim, 1, true)
-                        then
-                            value = value .. task.preedit_delim .. original_key
-                        end
-
-                        local db_key = task.prefix .. key
-                        if seen_keys[db_key] then
+                        if seen_source_keys[source_key] then
                             duplicate_count = duplicate_count + 1
                         else
-                            seen_keys[db_key] = true
-                            if not update_aggregate(db, db_key, value) then
+                            seen_source_keys[source_key] = true
+
+                            if task.conversion then
+                                key = s_gsub(key, ".", task.conversion)
+                            end
+
+                            value = s_match(value, "^%s*(.-)%s*$")
+                            value = append_preedit(
+                                value, task.preedit_delim, original_key
+                            )
+
+                            local db_key = task.prefix .. key
+                            if written_db_keys[db_key] then
+                                local old_value, old_raw_key =
+                                    fetch_aggregate(db, db_key)
+
+                                if not old_value or not old_raw_key then
+                                    close()
+                                    return false
+                                end
+
+                                value = old_value .. "\t" .. value
+                                if not erase_raw_record(db, old_raw_key)
+                                    or not update_aggregate(db, db_key, value)
+                                then
+                                    close()
+                                    return false
+                                end
+                            elseif not update_aggregate(db, db_key, value) then
                                 close()
                                 return false
+                            else
+                                written_db_keys[db_key] = true
                             end
                         end
                     else
@@ -409,7 +469,7 @@ local function rebuild(tasks, db)
     if log and log.warning then
         if duplicate_count > 0 then
             log.warning(s_format(
-                "super_replacer: 已跳过 %d 行重复业务 key，仅保留第一次出现",
+                "super_replacer: 已跳过 %d 行重复原始业务 key，仅保留第一次出现",
                 duplicate_count
             ))
         end
@@ -485,8 +545,13 @@ local function connect_db(
 )
     local cached = db_instances[db_name]
     if cached then
-        retain_db(db_name)
-        return cached
+        if cached:loaded() then
+            retain_db(db_name)
+            return cached, false
+        end
+
+        db_instances[db_name] = nil
+        db_refs[db_name] = nil
     end
 
     local db = userdb.LevelDb(db_name)
@@ -501,7 +566,7 @@ local function connect_db(
         ) then
             db_instances[db_name] = db
             retain_db(db_name)
-            return db
+            return db, false
         end
 
         db:close()
@@ -541,7 +606,7 @@ local function connect_db(
 
     db_instances[db_name] = db
     retain_db(db_name)
-    return db
+    return db, true
 end
 -- 释放当前组件引用，并在最后一个使用者退出时关闭数据库。
 local function release_db(env)
@@ -561,7 +626,9 @@ local function release_db(env)
 
     db_refs[db_name] = nil
     if db_instances[db_name] == db then db_instances[db_name] = nil end
-    db:close()
+
+    collectgarbage()
+    if db:loaded() then db:close() end
 end
 
 -- 当前输入生命周期内缓存“两字前缀桶”；匹配结论仍按每个新起点重新判断。
@@ -591,6 +658,7 @@ local function fetch_fmm_bucket(db, prefix, stem, fmm_cache)
             end
         end
 
+        -- 最后一个数据库使用者退出时由 release_db 统一强制回收。
         accessor = nil
     end
 
@@ -647,6 +715,8 @@ end
 
 -- 模块接口
 function M.init(env)
+    if env.db then release_db(env) end
+
     env.fmm_cache = {}
     env.fmm_offsets = {}
     env.fmm_parts = {}
@@ -850,11 +920,17 @@ function M.init(env)
     local merged_tasks, scheme_sigs, union_sig =
         merge_build_tasks(env, ns, tasks, user_dir)
 
-    env.db = connect_db(
+    local rebuilt
+    env.db, rebuilt = connect_db(
         db_name, current_version, env.delimiter,
         merged_tasks, union_sig, scheme_sigs, env.fmm_cache
     )
     if env.db then env.db_name = db_name end
+
+    if rebuilt then
+        tasks, merged_tasks, scheme_sigs, union_sig = nil, nil, nil, nil
+        collectgarbage("collect")
+    end
 end
 
 function M.fini(env)
