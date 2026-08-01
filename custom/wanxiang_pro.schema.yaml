@@ -578,8 +578,8 @@ super_replacer:
       prefix: "_s2tw_"
       files:
         - lua/data/TWVariants.txt
-    - option: abbrev  # 对应上面开关名称
-      exclude_types: [pinyin]   # 该节点排除全拼使用
+    - option: abbrev  # 常规简码（非全拼、非星辰）
+      exclude_types: [pinyin, stars]
       mode: abbrev
       tags: [abc]
       prefix: "_abbr_"
@@ -589,6 +589,15 @@ super_replacer:
       files:
         - lua/data/abbrev.txt
         - lua/data/chengyu.txt
+    - option: abbrev  # 星辰双拼专用简码（声母键位不同；须用独立 prefix，避免与 abbrev.txt 在 replacer 库撞 key）
+      only_types: [stars]
+      mode: abbrev
+      tags: [abc]
+      prefix: "_abbr_stars_"
+      abbrev_rule: "1,6"
+      files:
+        - lua/data/abbrev_stars.txt
+        - lua/data/chengyu_stars.txt
 
 
 # 字符集过滤lua
