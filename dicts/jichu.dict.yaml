@@ -7581,15 +7581,15 @@ sort: by_weight
 并获	bìng huò	192
 兵火	bīng huǒ	153
 兵祸	bīng huò	122
-丙吉	bǐng jí	243
-并集	bìng jí	119
-病机	bìng jī	95
-丙基	bǐng jī	76
-丙级	bǐng jí	60
-病急	bìng jí	48
+并集	bìng jí	319
+丙级	bǐng jí	260
+病机	bìng jī	195
+丙基	bǐng jī	176
+病急	bìng jí	148
+丙吉	bǐng jí	143
+并机	bìng jī	84
 并击	bìng jī	38
 冰肌	bīng jī	30
-并机	bìng jī	24
 冰机	bīng jī	12
 病假	bìng jià	939
 兵家	bīng jiā	844
@@ -32847,6 +32847,7 @@ sort: by_weight
 风俗	fēng sú	3969
 风速	fēng sù	2929
 封塑	fēng sù	580
+峰速	fēng sù	431
 烽燧	fēng suì	119
 封锁	fēng suǒ	5332
 风塔	fēng tǎ	612
@@ -61628,7 +61629,6 @@ sort: by_weight
 绝代	jué dài	286
 绝倒	jué dǎo	66
 觉得	jué de	256302
-绝的	jué de	992
 绝地	jué dì	1627
 决堤	jué dī	678
 掘地	jué dì	160
@@ -84349,6 +84349,7 @@ sort: by_weight
 宁叔	níng shū	400
 凝霜	níng shuāng	104
 宁死	níng sǐ	446
+拧死	níng sǐ	222
 凝思	níng sī	94
 拧松	nǐng sōng	57
 宁宿	níng sù	356
@@ -99684,6 +99685,7 @@ sort: by_weight
 杀场	shā chǎng	552
 砂场	shā chǎng	497
 刹车	shā chē	9932
+啥车	shá chē	1563
 莎车	shā chē	765
 沙尘	shā chén	992
 沙城	shā chéng	436
@@ -99970,7 +99972,6 @@ sort: by_weight
 沙滩	shā tān	4267
 沙坦	shā tǎn	783
 砂糖	shā táng	1313
-沙糖	shā táng	702
 沙塘	shā táng	588
 沙特	shā tè	5473
 沙田	shā tián	339
@@ -129717,7 +129718,7 @@ sort: by_weight
 象头	xiàng tóu	57
 香头	xiāng tóu	45
 巷头	xiàng tóu	36
-想吐	xiǎng tǔ	2590
+想吐	xiǎng tù	2590
 乡土	xiāng tǔ	1039
 相图	xiàng tú	445
 详图	xiáng tú	194
@@ -138462,7 +138463,7 @@ sort: by_weight
 瑶海	yáo hǎi	904
 药害	yào hài	592
 摇撼	yáo hàn	82
-要好	yāo hǎo	16388
+要好	yào hǎo	16388
 摇号	yáo hào	1598
 药号	yào hào	508
 要和	yào hé	7674
@@ -140235,7 +140236,8 @@ sort: by_weight
 意根	yì gēn	191
 已跟	yǐ gēn	152
 翼根	yì gēn	121
-一更	yī gēng	1696
+已更	yǐ gēng	1696
+一更	yī gēng	526
 一共	yí gòng	41181
 义工	yì gōng	2003
 以供	yǐ gōng	1959
@@ -150512,8 +150514,8 @@ sort: by_weight
 赠饮	zèng yǐn	774
 增盈	zēng yíng	9
 赠友	zèng yǒu	500
-赠与	zèng yǔ	2170
-赠予	zèng yǔ	1667
+赠予	zèng yǔ	2170
+赠与	zèng yǔ	1667
 增雨	zēng yǔ	756
 增援	zēng yuán	1485
 增员	zēng yuán	1411
@@ -177890,8 +177892,6 @@ sort: by_weight
 白砂苔	bái shā tái	4
 白沙滩	bái shā tān	107
 白砂糖	bái shā táng	2091
-白沙糖	bái shā táng	418
-白沙塘	bái shā táng	239
 白沙沱	bái shā tuó	382
 白沙瓦	bái shā wǎ	50
 白沙湾	bái shā wān	25
@@ -203482,7 +203482,6 @@ sort: by_weight
 不能得	bù néng dé	1003
 不能等	bù néng děng	1058
 不能点	bù néng diǎn	1017
-不能调	bù néng diào	976
 不能掉	bù néng diào	783
 不能跌	bù néng diē	554
 不能顶	bù néng dǐng	585
@@ -203665,6 +203664,7 @@ sort: by_weight
 不能逃	bù néng táo	837
 不能提	bù néng tí	1548
 不能填	bù néng tián	35
+不能调	bù néng tiáo	976
 不能跳	bù néng tiào	819
 不能挑	bù néng tiāo	657
 不能贴	bù néng tiē	652
@@ -276561,7 +276561,7 @@ sort: by_weight
 都想娶	dōu xiǎng qǔ	418
 都想死	dōu xiǎng sǐ	38
 都想听	dōu xiǎng tīng	6
-都想吐	dōu xiǎng tǔ	706
+都想吐	dōu xiǎng tù	706
 豆香味	dòu xiāng wèi	675
 都想问	dōu xiǎng wèn	53
 都想笑	dōu xiǎng xiào	242
@@ -302236,7 +302236,8 @@ sort: by_weight
 该材质	gāi cái zhì	333
 该餐馆	gāi cān guǎn	598
 该参加	gāi cān jiā	720
-该参数	gāi cān shù	590
+改参数	gǎi cān shù	590
+该参数	gāi cān shù	270
 该餐厅	gāi cān tīng	999
 该餐饮	gāi cān yǐn	405
 该仓库	gāi cāng kù	486
@@ -314178,6 +314179,7 @@ sort: by_weight
 跟在了	gēn zài le	752
 跟咱们	gēn zán men	860
 跟着吧	gēn zhe ba	513
+跟着变	gēn zhe biàn	151
 跟着唱	gēn zhe chàng	484
 跟着吃	gēn zhe chī	35
 跟着打	gēn zhe dǎ	38
@@ -330842,7 +330844,7 @@ sort: by_weight
 还要给	hái yào gěi	1262
 还要贵	hái yào guì	349
 还要过	hái yào guò	842
-还要好	hái yāo hǎo	1171
+还要好	hái yào hǎo	1171
 还要会	hái yào huì	738
 还要交	hái yào jiāo	891
 还要紧	hái yào jǐn	608
@@ -335137,7 +335139,7 @@ sort: by_weight
 好想他	hǎo xiǎng tā	25
 好想她	hǎo xiǎng tā	22
 好想听	hǎo xiǎng tīng	639
-好想吐	hǎo xiǎng tǔ	540
+好想吐	hǎo xiǎng tù	540
 好想玩	hǎo xiǎng wán	576
 好向往	hǎo xiàng wǎng	634
 好像我	hǎo xiàng wǒ	571
@@ -343678,7 +343680,7 @@ sort: by_weight
 很想替	hěn xiǎng tì	436
 很香甜	hěn xiāng tián	963
 很想听	hěn xiǎng tīng	927
-很想吐	hěn xiǎng tǔ	680
+很想吐	hěn xiǎng tù	680
 很乡土	hěn xiāng tǔ	448
 很想玩	hěn xiǎng wán	634
 很向往	hěn xiàng wǎng	502
@@ -343911,7 +343913,7 @@ sort: by_weight
 很养颜	hěn yǎng yán	139
 很痒痒	hěn yǎng yǎng	423
 很摇滚	hěn yáo gǔn	482
-很要好	hěn yāo hǎo	160
+很要好	hěn yào hǎo	160
 很要紧	hěn yào jǐn	75
 很要命	hěn yào mìng	716
 很妖孽	hěn yāo niè	414
@@ -364155,7 +364157,7 @@ sort: by_weight
 会向她	huì xiàng tā	145
 回湘潭	huí xiāng tán	248
 会想通	huì xiǎng tōng	513
-会想吐	huì xiǎng tǔ	540
+会想吐	huì xiǎng tù	540
 会向外	huì xiàng wài	670
 会向往	huì xiàng wǎng	562
 会想问	huì xiǎng wèn	508
@@ -404442,7 +404444,7 @@ sort: by_weight
 旧相识	jiù xiāng shí	103
 就想睡	jiù xiǎng shuì	756
 就想听	jiù xiǎng tīng	729
-就想吐	jiù xiǎng tǔ	855
+就想吐	jiù xiǎng tù	855
 酒香味	jiǔ xiāng wèi	657
 就像我	jiù xiàng wǒ	5442
 就想笑	jiù xiǎng xiào	374
@@ -406823,7 +406825,6 @@ sort: by_weight
 觉到了	jué dào le	1440
 觉得啊	jué de a	842
 觉得吧	jué de ba	1107
-绝的吧	jué de ba	334
 觉得比	jué de bǐ	449
 觉得不	jué dé bù	2066
 觉得长	jué de cháng	914
@@ -407014,6 +407015,7 @@ sort: by_weight
 绝境时	jué jìng shí	540
 绝境中	jué jìng zhōng	698
 决绝地	jué jué de	138
+绝绝的	jué jué de	92
 觉觉了	jué jué le	432
 决绝了	jué jué le	357
 绝绝子	jué jué zǐ	939
@@ -414408,8 +414410,8 @@ sort: by_weight
 刻度表	kè dù biǎo	63
 刻度尺	kè dù chǐ	107
 客渡船	kè dù chuán	410
-刻度的	kè dù de	217
-可读的	kě dú de	195
+可读的	kě dú de	217
+刻度的	kè dù de	195
 可渡河	kě dù hé	369
 柯渡河	kē dù hé	84
 刻度井	kè dù jǐng	45
@@ -487137,7 +487139,7 @@ sort: by_weight
 你想听	nǐ xiǎng tīng	814
 你想通	nǐ xiǎng tōng	747
 你相同	nǐ xiāng tóng	505
-你想吐	nǐ xiǎng tǔ	590
+你想吐	nǐ xiǎng tù	590
 你想挖	nǐ xiǎng wā	288
 你想歪	nǐ xiǎng wāi	333
 你想玩	nǐ xiǎng wán	756
@@ -514791,7 +514793,7 @@ sort: by_weight
 请假了	qǐng jià le	801
 亲家了	qìng jia le	388
 清嘉录	qīng jiā lù	6
-亲家母	qìng jiā mǔ	41
+亲家母	qìng jia mǔ	41
 清嘉庆	qīng jiā qìng	53
 请加群	qǐng jiā qún	19
 请假人	qǐng jià rén	693
@@ -531997,7 +531999,7 @@ sort: by_weight
 弱岩层	ruò yán céng	144
 若言来	ruò yán lái	76
 弱阳性	ruò yáng xìng	60
-若要好	ruò yāo hǎo	297
+若要好	ruò yào hǎo	297
 若耶溪	ruò yē xī	25
 弱一点	ruò yì diǎn	814
 若衣服	ruò yī fu	423
@@ -537579,8 +537581,6 @@ sort: by_weight
 沙滩装	shā tān zhuāng	9
 砂糖橘	shā táng jú	518
 砂糖桔	shā táng jú	429
-沙糖桔	shā táng jú	247
-沙糖橘	shā táng jú	194
 沙塘鳢	shā táng lǐ	6
 沙塘园	shā táng yuán	333
 沙套湖	shā tào hú	76
@@ -590584,7 +590584,7 @@ sort: by_weight
 他想听	tā xiǎng tīng	572
 他想通	tā xiǎng tōng	666
 他相同	tā xiāng tóng	509
-他想吐	tā xiǎng tǔ	310
+他想吐	tā xiǎng tù	310
 他想挖	tā xiǎng wā	234
 他向外	tā xiàng wài	251
 他想玩	tā xiǎng wán	522
@@ -591353,7 +591353,7 @@ sort: by_weight
 他要过	tā yào guò	590
 他咬过	tā yǎo guò	258
 他要害	tā yào hài	405
-他要好	tā yāo hǎo	724
+他要好	tā yào hǎo	724
 他要和	tā yào hé	734
 他要喝	tā yào hē	357
 他吆喝	tā yāo he	195
@@ -639776,7 +639776,7 @@ sort: by_weight
 我想通	wǒ xiǎng tōng	950
 我相同	wǒ xiāng tóng	543
 我想同	wǒ xiǎng tóng	322
-我想吐	wǒ xiǎng tǔ	734
+我想吐	wǒ xiǎng tù	734
 我想退	wǒ xiǎng tuì	729
 我想挖	wǒ xiǎng wā	320
 我向外	wǒ xiàng wài	270
@@ -661706,9 +661706,9 @@ sort: by_weight
 想投诉	xiǎng tóu sù	688
 像头猪	xiàng tóu zhū	410
 想投资	xiǎng tóu zī	958
-想吐啊	xiǎng tǔ a	436
+想吐啊	xiǎng tù a	436
 乡土菜	xiāng tǔ cài	513
-想吐槽	xiǎng tǔ cáo	2035
+想吐槽	xiǎng tù cáo	2035
 乡土地	xiāng tǔ dì	536
 像土豆	xiàng tǔ dòu	630
 乡土剧	xiāng tǔ jù	459
@@ -661720,7 +661720,7 @@ sort: by_weight
 乡土情	xiāng tǔ qíng	616
 像图上	xiàng tú shàng	441
 乡土味	xiāng tǔ wèi	38
-想吐我	xiǎng tǔ wǒ	441
+想吐我	xiǎng tù wǒ	441
 乡土性	xiāng tǔ xìng	450
 像兔子	xiàng tù zi	644
 想退吧	xiǎng tuì ba	207
@@ -689983,25 +689983,25 @@ sort: by_weight
 要喊他	yào hǎn tā	441
 要喊她	yào hǎn tā	346
 要喊我	yào hǎn wǒ	526
-要好啊	yāo hǎo a	562
-要好吧	yāo hǎo ba	639
+要好啊	yào hǎo a	562
+要好吧	yào hǎo ba	639
 摇号吧	yáo hào ba	179
-要好点	yāo hǎo diǎn	182
-要好多	yāo hǎo duō	968
-要好好	yāo hǎo hǎo	1701
-要好喝	yāo hǎo hē	688
+要好点	yào hǎo diǎn	182
+要好多	yào hǎo duō	968
+要好好	yào hǎo hǎo	1701
+要好喝	yào hǎo hē	688
 摇号机	yáo hào jī	6
-要好久	yāo hǎo jiǔ	75
-要好看	yāo hǎo kàn	490
-要好了	yāo hǎo le	742
+要好久	yào hǎo jiǔ	75
+要好看	yào hǎo kàn	490
+要好了	yào hǎo le	742
 药好了	yào hǎo le	494
 摇号了	yáo hào le	229
 摇号呢	yáo hào ne	238
-要好生	yāo hǎo shēng	612
+要好生	yào hǎo shēng	612
 要耗时	yào hào shí	608
 腰好酸	yāo hǎo suān	270
-要好些	yāo hǎo xiē	399
-要好用	yāo hǎo yòng	245
+要好些	yào hǎo xiē	399
+要好用	yào hǎo yòng	245
 要耗用	yào hào yòng	220
 邀好友	yāo hǎo yǒu	9
 咬合板	yǎo hé bǎn	328
@@ -696873,7 +696873,7 @@ sort: by_weight
 一更换	yī gēng huàn	302
 已更名	yǐ gēng míng	688
 意更浓	yì gèng nóng	688
-已更完	yǐ gèng wán	392
+已更完	yǐ gēng wán	392
 异庚烷	yì gēng wán	4
 已更为	yǐ gēng wéi	414
 已更新	yǐ gēng xīn	1316
@@ -732861,9 +732861,8 @@ sort: by_weight
 赠与方	zèng yǔ fāng	441
 赠渔父	zèng yú fǔ	50
 赠予了	zèng yǔ le	549
-赠与你	zèng yǔ nǐ	482
-赠与人	zèng yǔ rén	662
-赠予人	zèng yǔ rén	376
+赠予你	zèng yǔ nǐ	482
+赠予人	zèng yǔ rén	662
 赠与税	zèng yǔ shuì	135
 赠与者	zèng yǔ zhě	25
 增粘剂	zēng zhān jì	248
@@ -737495,8 +737494,7 @@ sort: by_weight
 这个骚	zhè ge sāo	531
 这歌声	zhè gē shēng	522
 这个是	zhè ge shì	38242
-这个时	zhè ge shí	11756
-这个事	zhè ge shì	1697
+这个事	zhè ge shì	11756
 这个书	zhè ge shū	2851
 这个数	zhè ge shù	558
 这个送	zhè ge sòng	792
@@ -765267,7 +765265,7 @@ sort: by_weight
 最养胃	zuì yǎng wèi	500
 最养眼	zuì yǎng yǎn	16
 最摇摆	zuì yáo bǎi	513
-最要好	zuì yāo hǎo	824
+最要好	zuì yào hǎo	824
 最要紧	zuì yào jǐn	950
 最要命	zuì yào mìng	1545
 最妖娆	zuì yāo ráo	396
@@ -778988,8 +778986,7 @@ sort: by_weight
 白沙片区	bái shā piàn qū	117
 白沙撒字	bái shā sā zì	248
 白沙宋墓	bái shā sòng mù	189
-白沙糖浆	bái shā táng jiāng	4
-白砂糖克	bái shā táng kè	652
+白砂糖浆	bái shā táng jiāng	4
 白沙瓦人	bái shā wǎ rén	4
 白沙湾路	bái shā wān lù	130
 白沙细玩	bái shā xì wán	4
@@ -782123,6 +782120,7 @@ sort: by_weight
 板障静脉	bǎn zhàng jìng mài	76
 班长史今	bān zhǎng shǐ jīn	19
 班长书记	bān zhǎng shū jì	117
+半掌碳板	bàn zhǎng tàn bǎn	45
 板樟堂街	bǎn zhāng táng jiē	220
 板樟堂巷	bǎn zhāng táng xiàng	99
 半张纸片	bàn zhāng zhǐ piàn	144
@@ -794137,7 +794135,7 @@ sort: by_weight
 逼着我们	bī zhe wǒ men	626
 笔者相信	bǐ zhě xiāng xìn	590
 闭着眼的	bì zhe yǎn de	472
-闭着眼睛	bì zhe yǎn jīng	3021
+闭着眼睛	bì zhe yǎn jing	3021
 闭着眼买	bì zhe yǎn mǎi	60
 笔者以为	bǐ zhě yǐ wéi	747
 笔者有幸	bǐ zhě yǒu xìng	531
@@ -825856,7 +825854,6 @@ sort: by_weight
 成群打伙	chéng qún dǎ huǒ	130
 成群结党	chéng qún jié dǎng	405
 成群结队	chéng qún jié duì	1231
-成群结对	chéng qún jié duì	392
 成群结伙	chéng qún jié huǒ	9
 成群逐队	chéng qún zhú duì	4
 成群作队	chéng qún zuò duì	144
@@ -827610,7 +827607,7 @@ sort: by_weight
 赤道视差	chì dào shì chà	4
 吃到碗里	chī dào wǎn lǐ	130
 持刀威胁	chí dāo wēi xié	572
-吃到想吐	chī dào xiǎng tǔ	490
+吃到想吐	chī dào xiǎng tù	490
 迟到小姐	chí dào xiǎo jiě	356
 持刀行凶	chí dāo xíng xiōng	22
 赤道洋流	chì dào yáng liú	356
@@ -873866,8 +873863,8 @@ sort: by_weight
 都要关注	dōu yào guān zhù	119
 都要喊人	dōu yào hǎn rén	130
 都要喊我	dōu yào hǎn wǒ	202
-都要好的	dōu yāo hǎo de	477
-都要好些	dōu yāo hǎo xiē	423
+都要好的	dōu yào hǎo de	477
+都要好些	dōu yào hǎo xiē	423
 都要喝点	dōu yào hē diǎn	297
 都要花钱	dōu yào huā qián	239
 都咬坏了	dōu yǎo huài le	153
@@ -880832,7 +880829,7 @@ sort: by_weight
 恶心死人	ě xīn sǐ rén	63
 恶心透顶	ě xīn tòu dǐng	22
 恶心透了	ě xīn tòu le	75
-恶心想吐	ě xīn xiǎng tǔ	292
+恶心想吐	ě xīn xiǎng tù	292
 恶心欲呕	ě xīn yù ǒu	346
 恶心欲吐	ě xīn yù tǔ	9
 恶心至极	ě xīn zhì jí	192
@@ -888517,7 +888514,7 @@ sort: by_weight
 凡事小心	fán shì xiǎo xīn	378
 凡事谢恩	fán shì xiè ēn	194
 反式雄酮	fǎn shì xióng tóng	90
-凡事要好	fán shì yāo hǎo	171
+凡事要好	fán shì yào hǎo	171
 反什叶派	fǎn shí yè pài	153
 反式异构	fǎn shì yì gòu	396
 凡事有度	fán shì yǒu dù	50
@@ -891264,8 +891261,8 @@ sort: by_weight
 房屋预售	fáng wū yù shòu	16
 防务预算	fáng wù yù suàn	279
 房屋原值	fáng wū yuán zhí	396
+房屋赠予	fáng wū zèng yǔ	19
 房屋赠与	fáng wū zèng yǔ	16
-房屋赠予	fáng wū zèng yǔ	14
 房屋政策	fáng wū zhèng cè	513
 房屋征迁	fáng wū zhēng qiān	405
 房屋征收	fáng wū zhēng shōu	868
@@ -892843,7 +892840,7 @@ sort: by_weight
 非常严重	fēi cháng yán zhòng	2807
 非常洋气	fēi cháng yáng qì	464
 非常养眼	fēi cháng yǎng yǎn	580
-非常要好	fēi cháng yāo hǎo	738
+非常要好	fēi cháng yào hǎo	738
 非常耀眼	fēi cháng yào yǎn	549
 非常遥远	fēi cháng yáo yuǎn	711
 非常一般	fēi cháng yì bān	1242
@@ -952906,7 +952903,7 @@ sort: by_weight
 很想睡觉	hěn xiǎng shuì jiào	63
 很想睡了	hěn xiǎng shuì le	180
 很想体验	hěn xiǎng tǐ yàn	522
-很想吐槽	hěn xiǎng tǔ cáo	608
+很想吐槽	hěn xiǎng tù cáo	608
 很向往的	hěn xiàng wǎng de	580
 很想问问	hěn xiǎng wèn wèn	756
 很像样子	hěn xiàng yàng zi	266
@@ -956090,7 +956087,7 @@ sort: by_weight
 鸿爪留泥	hóng zhǎo liú ní	45
 鸿爪雪泥	hóng zhǎo xuě ní	3
 红遮翠拥	hóng zhē cuì yōng	45
-红着眼睛	hóng zhe yǎn jīng	286
+红着眼睛	hóng zhe yǎn jing	286
 红着眼眶	hóng zhe yǎn kuàng	122
 虹镇老街	hóng zhèn lǎo jiē	360
 泓峥萧瑟	hóng zhēng xiāo sè	9
@@ -988247,7 +988244,7 @@ sort: by_weight
 家装咨询	jiā zhuāng zī xún	270
 家准备了	jiā zhǔn bèi le	900
 嘉卓留学	jiā zhuó liú xué	180
-夹着眼睛	jiā zhuó yǎn jīng	4
+夹着眼睛	jiā zhuó yǎn jing	4
 加字改值	jiā zì gǎi zhí	180
 架子工证	jià zi gōng zhèng	45
 佳子公主	jiā zǐ gōng zhǔ	526
@@ -1028407,7 +1028404,7 @@ sort: by_weight
 刻骨相思	kè gǔ xiāng sī	6
 刻骨挚爱	kè gǔ zhì ài	45
 刻骨之恨	kè gǔ zhī hèn	45
-嗑瓜子儿	kē guā zǐ ér	9
+嗑瓜子儿	kē guā zǐ er	9
 客观标准	kè guān biāo zhǔn	436
 客官不要	kè guān bú yào	3
 可观测的	kě guān cè de	598
@@ -1077803,7 +1077800,7 @@ sort: by_weight
 密褶红菇	mì zhě hóng gū	50
 密着空间	mì zhe kōng jiān	76
 密着拓扑	mì zhe tuò pū	225
-眯着眼睛	mī zhe yǎn jīng	565
+眯着眼睛	mī zhe yǎn jing	565
 秘珍济阴	mì zhēn jì yīn	45
 密执安湖	mì zhí ān hú	117
 密执安州	mì zhí ān zhōu	9
@@ -1098022,8 +1098019,8 @@ sort: by_weight
 你要疯吧	nǐ yào fēng ba	4
 你要嘎哈	nǐ yào gā hā	76
 你要给哥	nǐ yào gěi gē	50
-你要好好	nǐ yāo hǎo hǎo	305
-你要好生	nǐ yāo hǎo shēng	234
+你要好好	nǐ yào hǎo hǎo	305
+你要好生	nǐ yào hǎo shēng	234
 你要会看	nǐ yào huì kàn	230
 你要回切	nǐ yào huí qiè	4
 你要记到	nǐ yào jì dào	144
@@ -1137889,6 +1137886,7 @@ sort: by_weight
 权杖骑士	quán zhàng qí shì	162
 权杖侍从	quán zhàng shì cóng	76
 权杖首牌	quán zhàng shǒu pái	117
+全掌碳板	quán zhǎng tàn bǎn	45
 权杖王后	quán zhàng wáng hòu	99
 全真道人	quán zhēn dào rén	234
 全真道士	quán zhēn dào shì	28
@@ -1233236,7 +1233234,7 @@ sort: by_weight
 头晕头疼	tóu yūn tóu téng	608
 头晕头痛	tóu yūn tóu tòng	891
 头晕无力	tóu yūn wú lì	490
-头晕想吐	tóu yūn xiǎng tǔ	495
+头晕想吐	tóu yūn xiǎng tù	495
 头晕心悸	tóu yūn xīn jì	621
 头晕胸闷	tóu yūn xiōng mēn	644
 头晕眼花	tóu yūn yǎn huā	590
@@ -1253631,7 +1253629,7 @@ sort: by_weight
 我更喜欢	wǒ gèng xǐ huan	5357
 我更希望	wǒ gèng xī wàng	1495
 我更想你	wǒ gèng xiǎng nǐ	270
-我更想吐	wǒ gèng xiǎng tǔ	243
+我更想吐	wǒ gèng xiǎng tù	243
 我更新呢	wǒ gēng xīn ne	50
 我更新完	wǒ gēng xīn wán	19
 我公交车	wǒ gōng jiāo chē	243
@@ -1256883,7 +1256881,7 @@ sort: by_weight
 我也想骑	wǒ yě xiǎng qí	234
 我也想切	wǒ yě xiǎng qiè	4
 我也想去	wǒ yě xiǎng qù	217
-我也想吐	wǒ yě xiǎng tǔ	328
+我也想吐	wǒ yě xiǎng tù	328
 我也想问	wǒ yě xiǎng wèn	298
 我也相信	wǒ yě xiāng xìn	976
 我也想呀	wǒ yě xiǎng ya	266
@@ -1284747,7 +1284745,7 @@ sort: by_weight
 效果显著	xiào guǒ xiǎn zhù	1137
 效果相当	xiào guǒ xiāng dāng	855
 笑果演员	xiào guǒ yǎn yuán	45
-效果要好	xiào guǒ yāo hǎo	801
+效果要好	xiào guǒ yào hǎo	801
 小果野蕉	xiǎo guǒ yě jiāo	207
 效果一般	xiào guǒ yì bān	1188
 效果意思	xiào guǒ yì si	151
@@ -1313930,16 +1313928,16 @@ sort: by_weight
 摇号方式	yáo hào fāng shì	486
 摇号购房	yáo hào gòu fáng	194
 摇号过程	yáo hào guò chéng	364
-要好好的	yāo hǎo hǎo de	1094
+要好好的	yào hǎo hǎo de	1094
 摇号结果	yáo hào jié guǒ	508
-要好久哦	yāo hǎo jiǔ ó	220
+要好久哦	yào hǎo jiǔ ó	220
 摇号录取	yáo hào lù qǔ	180
 摇号买房	yáo hào mǎi fáng	252
 摇号配租	yáo hào pèi zū	472
 摇号入学	yáo hào rù xué	212
 摇号申请	yáo hào shēn qǐng	414
 摇号时间	yáo hào shí jiān	288
-要好些了	yāo hǎo xiē le	333
+要好些了	yào hǎo xiē le	333
 摇号新政	yáo hào xīn zhèng	144
 摇号选房	yáo hào xuǎn fáng	351
 摇号政策	yáo hào zhèng cè	446
@@ -1384494,7 +1384492,7 @@ sort: by_weight
 正这条路	zhèng zhè tiáo lù	243
 整这玩意	zhěng zhè wán yì	194
 正者无敌	zhèng zhě wú dí	378
-睁着眼睛	zhēng zhe yǎn jīng	480
+睁着眼睛	zhēng zhe yǎn jing	480
 政者正也	zhèng zhě zhèng yě	333
 铮铮傲骨	zhēng zhēng ào gǔ	382
 铮铮不屈	zhēng zhēng bù qū	99
@@ -1389153,7 +1389151,7 @@ sort: by_weight
 质量协会	zhì liàng xié huì	0
 质量性状	zhì liàng xìng zhuàng	180
 质量验收	zhì liàng yàn shōu	25
-质量要好	zhì liàng yāo hǎo	760
+质量要好	zhì liàng yào hǎo	760
 质量要求	zhì liàng yāo qiú	804
 质量一般	zhì liàng yì bān	1400
 质量异常	zhì liàng yì cháng	418
