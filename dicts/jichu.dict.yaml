@@ -4480,7 +4480,7 @@ sort: by_weight
 背夫	bèi fū	60
 备付	bèi fù	48
 被覆	bèi fù	38
-悲夫	bēi fū	30
+悲夫	bēi fú	30
 北附	běi fù	24
 被改	bèi gǎi	656
 杯盖	bēi gài	395
@@ -62152,7 +62152,6 @@ sort: by_weight
 卡宾	kǎ bīn	170
 卡铂	kǎ bó	88
 卡不	kǎ bù	57
-咔擦	kā cā	702
 卡槽	kǎ cáo	1287
 咔嚓	kā chā	1482
 卡插	kǎ chā	950
@@ -76792,9 +76791,9 @@ sort: by_weight
 美爹	měi diē	697
 没跌	méi diē	562
 每碟	měi dié	359
-没订	méi dìng	986
-没顶	méi dǐng	937
-没定	méi dìng	726
+没定	méi dìng	986
+没订	méi dìng	937
+没顶	méi dǐng	726
 镁锭	měi dìng	130
 没懂	méi dǒng	1856
 没动	méi dòng	719
@@ -83804,7 +83803,6 @@ sort: by_weight
 年盒	nián hé	307
 年后	nián hòu	33623
 黏糊	nián hu	223
-粘糊	nián hu	212
 年化	nián huà	5972
 年华	nián huá	1375
 年画	nián huà	185
@@ -156816,7 +156814,6 @@ sort: by_weight
 中雨	zhōng yǔ	1001
 重于	zhòng yú	157
 种鱼	zhǒng yú	125
-中鱼	zhōng yú	100
 中宇	zhōng yǔ	80
 中域	zhōng yù	64
 中原	zhōng yuán	11759
@@ -157832,8 +157829,8 @@ sort: by_weight
 竹笙	zhú shēng	134
 竹升	zhú shēng	107
 诸省	zhū shěng	85
-主食	zhǔ shí	10940
-注释	zhù shì	9115
+注释	zhù shì	10940
+主食	zhǔ shí	9115
 注视	zhù shì	2235
 诸事	zhū shì	420
 主事	zhǔ shì	401
@@ -253417,8 +253414,8 @@ sort: by_weight
 但人间	dàn rén jiān	338
 但人均	dàn rén jūn	612
 但人口	dàn rén kǒu	630
-但忍了	dàn rěn le	1112
-担任了	dān rèn le	262
+担任了	dān rèn le	1112
+但忍了	dàn rěn le	262
 但人类	dàn rén lèi	855
 但人力	dàn rén lì	436
 但人流	dàn rén liú	504
@@ -305740,7 +305737,7 @@ sort: by_weight
 甘江河	gān jiāng hé	238
 干江河	gàn jiāng hé	129
 干将剑	gān jiāng jiàn	225
-干将路	gàn jiāng lù	526
+干将路	gān jiāng lù	526
 干姜炭	gān jiāng tàn	50
 赣江源	gàn jiāng yuán	387
 赶脚啊	gǎn jiǎo a	508
@@ -306209,7 +306206,7 @@ sort: by_weight
 疳气证	gān qì zhèng	45
 赶巧了	gǎn qiǎo le	585
 肝切除	gān qiē chú	500
-干亲家	gān qīn jiā	378
+干亲家	gān qīn jia	378
 感情啊	gǎn qíng a	747
 感情吧	gǎn qíng ba	747
 感情不	gǎn qíng bù	1292
@@ -490780,7 +490777,6 @@ sort: by_weight
 年后了	nián hòu le	639
 年后约	nián hòu yuē	3
 黏糊糊	nián hū hū	207
-粘糊糊	nián hū hū	186
 年华啊	nián huá a	396
 年华吧	nián huá ba	387
 年花了	nián huā le	716
@@ -491133,7 +491129,7 @@ sort: by_weight
 年头啊	nián tóu a	414
 年头吧	nián tóu ba	549
 念头吧	niàn tou ba	213
-年头儿	nián tóu ér	16
+年头儿	nián tóu er	16
 年头了	nián tóu le	1130
 念头了	niàn tou le	612
 年头里	nián tóu lǐ	504
@@ -506599,6 +506595,7 @@ sort: by_weight
 气乐了	qì lè le	576
 齐了吗	qí le ma	770
 起了吗	qǐ le ma	448
+起了没	qǐ le méi	152
 齐了没	qí le méi	33
 起了名	qǐ le míng	6
 起了泡	qǐ le pào	25
@@ -514786,7 +514783,7 @@ sort: by_weight
 请嘉宾	qǐng jiā bīn	716
 请假单	qǐng jià dān	44
 请加分	qǐng jiā fēn	549
-亲家公	qìng jiā gōng	28
+亲家公	qìng jia gōng	28
 氰甲基	qíng jiǎ jī	207
 请家教	qǐng jiā jiào	680
 庆佳节	qìng jiā jié	572
@@ -698176,6 +698173,7 @@ sort: by_weight
 益精气	yì jīng qì	131
 已经去	yǐ jīng qù	1354
 一景区	yì jǐng qū	354
+已经是	yǐ jīng shì	2593
 溢晶石	yì jīng shí	10
 益精髓	yì jīng suǐ	259
 移镜头	yí jìng tóu	190
@@ -701601,10 +701599,9 @@ sort: by_weight
 艺术科	yì shù kē	107
 已输了	yǐ shū le	6
 艺术类	yì shù lèi	2236
-已梳理	yǐ shū lǐ	6
-艺术理	yì shù lǐ	5
-艺术里	yì shù lǐ	4
-已树立	yǐ shù lì	3
+已梳理	yǐ shū lǐ	46
+艺术里	yì shù lǐ	34
+已树立	yǐ shù lì	23
 已熟练	yǐ shú liàn	405
 艺术楼	yì shù lóu	544
 艺术论	yì shù lùn	35
@@ -701624,6 +701621,7 @@ sort: by_weight
 艺术圈	yì shù quān	774
 艺术人	yì shù rén	958
 已输入	yǐ shū rù	572
+一输入	yì shū rù	104
 已疏散	yǐ shū sàn	392
 艺术上	yì shù shàng	1012
 艺术社	yì shù shè	711
@@ -751415,7 +751413,6 @@ sort: by_weight
 终于来	zhōng yú lái	116
 终于了	zhōng yú le	706
 中娱乐	zhōng yú lè	521
-中鱼率	zhōng yú lǜ	392
 中御门	zhōng yù mén	441
 种玉米	zhòng yù mǐ	204
 重与轻	zhòng yǔ qīng	324
@@ -754620,7 +754617,9 @@ sort: by_weight
 注意吧	zhù yì ba	593
 主义吧	zhǔ yì ba	356
 猪一般	zhū yì bān	603
-注意被	zhù yì bèi	598
+煮一杯	zhǔ yì bēi	229
+注意呗	zhù yì bei	198
+注意被	zhù yì bèi	76
 祝义财	zhù yì cái	760
 祝义才	zhù yì cái	521
 祝义材	zhù yì cái	244
@@ -773717,7 +773716,7 @@ sort: by_weight
 傲睨一切	ào nì yí qiè	99
 傲睨一世	ào nì yí shì	99
 傲睨自若	ào nì zì ruò	189
-熬年头儿	áo nián tóu ér	45
+熬年头儿	áo nián tóu er	45
 熬牛肉汤	áo niú ròu tāng	639
 傲农生物	ào nóng shēng wù	130
 奥努阿库	ào nǔ ā kù	338
@@ -810478,7 +810477,7 @@ sort: by_weight
 不一般呢	bù yī bān ne	405
 不一般呀	bù yī bān ya	378
 不易保存	bú yì bǎo cún	598
-不亦悲夫	bú yì bēi fū	202
+不亦悲夫	bú yì bēi fú	202
 不亦悲乎	bú yì bēi hū	248
 不依比例	bù yī bǐ lì	76
 不易变色	bú yì biàn sè	364
@@ -882786,7 +882785,7 @@ sort: by_weight
 儿女牵衣	ér nǚ qiān yī	4
 儿女情长	ér nǚ qíng cháng	850
 儿女情多	ér nǚ qíng duō	76
-儿女亲家	ér nǚ qìng jiā	567
+儿女亲家	ér nǚ qìng jia	567
 儿女双全	ér nǚ shuāng quán	752
 儿女私情	ér nǚ sī qíng	616
 二女同居	èr nǚ tóng jū	212
@@ -1022807,7 +1022806,6 @@ sort: by_weight
 卡环太松	kǎ huán tài sōng	45
 卡介苗素	kǎ jiè miáo sù	153
 咔咔嚓嚓	kā kā cā cā	130
-卡卡角角	kǎ kǎ jiǎo jiǎo	400
 咔咔作响	kā kā zuò xiǎng	531
 卡口灯泡	kǎ kǒu dēng pào	99
 卡口直径	kǎ kǒu zhí jìng	76
@@ -1355723,7 +1355721,6 @@ sort: by_weight
 玉女剑法	yù nǚ jiàn fǎ	378
 玉女金童	yù nǚ jīn tóng	171
 玉女添丁	yù nǚ tiān dīng	333
-与女无瓜	yǔ nǚ wú guā	45
 玉女嬉春	yù nǚ xī chūn	117
 玉女心经	yù nǚ xīn jīng	626
 渝派富豪	yú pài fù háo	396
