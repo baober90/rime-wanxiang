@@ -27664,7 +27664,6 @@ sort: by_weight
 钝的	dùn de	175
 蹲地	dūn dì	223
 遁地	dùn dì	212
-囤地	dùn dì	201
 蹲点	dūn diǎn	1099
 吨度	dūn dù	482
 顿顿	dùn dùn	1046
@@ -27691,7 +27690,6 @@ sort: by_weight
 敦化	dūn huà	679
 敦煌	dūn huáng	4123
 盾徽	dùn huī	104
-囤货	dùn huò	1143
 炖鸡	dùn jī	534
 吨级	dūn jí	335
 遁迹	dùn jì	268
@@ -27710,9 +27708,7 @@ sort: by_weight
 炖了	dùn le	826
 蹲了	dūn le	533
 钝了	dùn le	147
-囤了	dùn le	117
 炖梨	dùn lí	544
-囤粮	dùn liáng	504
 敦伦	dūn lún	608
 墩帽	dūn mào	117
 敦睦	dūn mù	13
@@ -50876,7 +50872,7 @@ sort: by_weight
 火墙	huǒ qiáng	2248
 火枪	huǒ qiāng	342
 活禽	huó qín	837
-火情	huǒ qíng	214
+火情	huǒ qíng	1214
 火球	huǒ qiú	2063
 活球	huó qiú	563
 获取	huò qǔ	78158
@@ -53158,6 +53154,7 @@ sort: by_weight
 加分	jiā fēn	12412
 加粉	jiā fěn	1120
 加份	jiā fèn	798
+假粉	jiǎ fěn	616
 甲酚	jiǎ fēn	512
 家风	jiā fēng	637
 夹缝	jiā fèng	449
@@ -64098,8 +64095,8 @@ sort: by_weight
 可洗	kě xǐ	100
 客席	kè xí	80
 课下	kè xià	2581
+刻下	kè xià	948
 颏下	kē xià	436
-刻下	kè xià	348
 可下	kě xià	278
 可先	kě xiān	556
 刻线	kè xiàn	528
@@ -86918,7 +86915,6 @@ sort: by_weight
 彭年	péng nián	25
 鹏鸟	péng niǎo	590
 澎湃	péng pài	1947
-彭湃	péng pài	702
 碰牌	pèng pái	437
 砰砰	pēng pēng	669
 蓬蓬	péng péng	342
@@ -93337,6 +93333,7 @@ sort: by_weight
 轻吻	qīng wěn	188
 青文	qīng wén	150
 轻文	qīng wén	120
+清文	qīng wén	43
 请我	qǐng wǒ	1303
 请勿	qǐng wù	3043
 轻舞	qīng wǔ	778
@@ -119707,11 +119704,13 @@ sort: by_weight
 吞吃	tūn chī	160
 屯村	tún cūn	896
 吞到	tūn dào	35
+囤地	tún dì	201
 屯点	tún diǎn	540
 吞掉	tūn diào	757
 屯儿	tún ér	508
 吞服	tūn fú	195
 屯货	tún huò	2854
+囤货	tún huò	1143
 囤积	tún jī	2625
 臀肌	tún jī	737
 臀尖	tún jiān	28
@@ -119723,7 +119722,9 @@ sort: by_weight
 屯垦	tún kěn	742
 吞了	tūn le	1297
 屯了	tún le	715
+囤了	tún le	117
 屯里	tún lǐ	119
+囤粮	tún liáng	504
 屯粮	tún liáng	176
 屯留	tún liú	141
 褪毛	tùn máo	504
@@ -148706,6 +148707,7 @@ sort: by_weight
 运能	yùn néng	85
 云泥	yún ní	770
 云霓	yún ní	732
+云辇	yún niǎn	212
 酝酿	yùn niàng	3087
 芸娘	yún niáng	729
 愠怒	yùn nù	185
@@ -155897,6 +155899,7 @@ sort: by_weight
 止赚	zhǐ zhuàn	537
 制砖	zhì zhuān	524
 只装	zhǐ zhuāng	458
+直装	zhí zhuāng	342
 支装	zhī zhuāng	329
 之状	zhī zhuàng	263
 直撞	zhí zhuàng	210
@@ -198009,7 +198012,6 @@ sort: by_weight
 博尼约	bó ní yuē	423
 播娘蒿	bō niáng hāo	333
 玻尿酸	bō niào suān	848
-波尿酸	bō niào suān	266
 博涅克	bó niè kè	16
 伯宁罕	bó níng hǎn	279
 波牛市	bō niú shì	792
@@ -216661,6 +216663,7 @@ sort: by_weight
 超级大	chāo jí dà	1462
 炒鸡蛋	chǎo jī dàn	722
 超级丹	chāo jí dān	648
+超级岛	chāo jí dǎo	162
 超级稻	chāo jí dào	97
 超级低	chāo jí dī	242
 炒鸡店	chǎo jī diàn	405
@@ -216709,7 +216712,6 @@ sort: by_weight
 超级忙	chāo jí máng	540
 超级美	chāo jí měi	994
 超级萌	chāo jí méng	702
-炒鸡萌	chǎo jī méng	384
 超级猛	chāo jí měng	257
 超级难	chāo jí nán	1066
 超级牛	chāo jí niú	796
@@ -280019,7 +280021,6 @@ sort: by_weight
 蹲点了	dūn diǎn le	423
 炖吊子	dùn diào zi	572
 炖冬菇	dùn dōng gū	266
-囤东西	dùn dōng xi	297
 炖豆腐	dùn dòu fu	860
 炖豆角	dùn dòu jiǎo	670
 吨吨杯	dūn dūn bēi	50
@@ -280070,7 +280071,6 @@ sort: by_weight
 敦煌舞	dūn huáng wǔ	6
 敦煌线	dūn huáng xiàn	279
 敦煌学	dūn huáng xué	122
-囤货吧	dùn huò ba	396
 炖鸡翅	dùn jī chì	306
 墩基础	dūn jī chǔ	369
 炖鸡蛋	dùn jī dàn	536
@@ -280095,7 +280095,6 @@ sort: by_weight
 炖老鸭	dùn lǎo yā	468
 炖了吧	dùn le ba	320
 顿了顿	dùn le dùn	1174
-囤粮食	dùn liáng shí	284
 吨粮田	dūn liáng tián	171
 遁龙桩	dùn lóng zhuāng	266
 炖萝卜	dùn luó bo	28
@@ -280118,7 +280117,6 @@ sort: by_weight
 盾牌手	dùn pái shǒu	387
 盾牌座	dùn pái zuò	82
 炖品店	dùn pǐn diàn	486
-囤起来	dùn qǐ lái	513
 炖起来	dùn qǐ lái	346
 蹲起来	dūn qǐ lái	231
 钝器伤	dùn qì shāng	47
@@ -280152,7 +280150,6 @@ sort: by_weight
 炖乌鸡	dùn wū jī	590
 顿悟了	dùn wù le	747
 顿悟说	dùn wù shuō	306
-囤物资	dùn wù zī	342
 蹲下吧	dūn xià ba	270
 蹲下来	dūn xià lái	1074
 蹲下了	dūn xià le	616
@@ -280168,7 +280165,6 @@ sort: by_weight
 炖燕窝	dùn yàn wō	603
 炖羊肉	dùn yáng ròu	94
 蹲一波	dūn yì bō	328
-囤一点	dùn yì diǎn	405
 蹲一蹲	dūn yì dūn	662
 顿一顿	dùn yí dùn	342
 蹲一个	dūn yí gè	358
@@ -282899,7 +282895,7 @@ sort: by_weight
 饿的话	è de huà	738
 饿得慌	è de huāng	53
 饿得快	è de kuài	66
-饿的轻	è de qīng	162
+饿得轻	è de qīng	162
 额的神	é de shén	540
 俄等国	é děng guó	31
 额滴个	é dī gè	477
@@ -324586,6 +324582,7 @@ sort: by_weight
 逛起来	guàng qǐ lái	94
 逛起了	guàng qǐ le	382
 光启路	guāng qǐ lù	248
+光启社	guāng qǐ shè	38
 光强度	guāng qiáng dù	138
 光切面	guāng qiē miàn	207
 逛青楼	guàng qīng lóu	468
@@ -329674,7 +329671,6 @@ sort: by_weight
 海流图	hǎi liú tú	342
 还留着	hái liú zhe	992
 还流着	hái liú zhe	562
-海龙囤	hǎi lóng dùn	400
 海龙府	hǎi lóng fǔ	212
 海龙号	hǎi lóng hào	378
 海龙卷	hǎi lóng juǎn	400
@@ -329682,6 +329678,7 @@ sort: by_weight
 海龙寺	hǎi lóng sì	310
 海龙腾	hǎi lóng téng	284
 海龙屯	hǎi lóng tún	428
+海龙囤	hǎi lóng tún	400
 海龙湾	hǎi lóng wān	369
 海龙丸	hǎi lóng wán	99
 海龙王	hǎi lóng wáng	50
@@ -346243,7 +346240,6 @@ sort: by_weight
 红血素	hóng xuè sù	99
 洪学智	hóng xué zhì	9
 红靴子	hóng xuē zi	266
-洪逊欣	hóng xùn xīn	225
 红牙板	hóng yá bǎn	6
 洪崖洞	hóng yá dòng	242
 红崖山	hóng yá shān	333
@@ -436190,7 +436186,6 @@ sort: by_weight
 亮视点	liàng shì diǎn	472
 粮食店	liáng shí diàn	365
 粮食堆	liáng shí duī	351
-粮食囤	liáng shí dùn	9
 粮食法	liáng shí fǎ	243
 梁师傅	liáng shī fu	113
 梁施工	liáng shī gōng	608
@@ -436214,6 +436209,7 @@ sort: by_weight
 粮食厅	liáng shí tīng	356
 凉石头	liáng shí tou	76
 两师徒	liǎng shī tú	328
+粮食囤	liáng shí tún	9
 凉师爷	liáng shī yé	76
 梁诗正	liáng shī zhèng	6
 粮食中	liáng shí zhōng	540
@@ -441038,6 +441034,7 @@ sort: by_weight
 流体化	liú tǐ huà	315
 流体屏	liú tǐ píng	207
 流体验	liú tǐ yàn	760
+流体云	liú tǐ yún	99
 流体在	liú tǐ zài	522
 六天半	liù tiān bàn	38
 六天后	liù tiān hòu	60
@@ -613352,11 +613349,13 @@ sort: by_weight
 氽大甲	tǔn dà jiǎ	6
 吞到了	tūn dào le	338
 吞掉了	tūn diào le	594
+囤东西	tún dōng xi	297
 屯发路	tún fā lù	279
 吞服了	tūn fú le	418
 臀果木	tún guǒ mù	346
 臀后线	tún hòu xiàn	153
 吞回了	tūn huí le	418
+囤货吧	tún huò ba	396
 吞火者	tūn huǒ zhě	99
 囤积了	tún jī le	621
 囤积癖	tún jī pǐ	31
@@ -613372,6 +613371,7 @@ sort: by_weight
 吞口水	tūn kǒu shuǐ	364
 吞了吧	tūn le ba	324
 吞了口	tūn le kǒu	644
+囤粮食	tún liáng shí	284
 屯粮食	tún liáng shí	19
 屯留的	tún liú de	266
 屯马线	tún mǎ xiàn	814
@@ -613379,6 +613379,7 @@ sort: by_weight
 吞没了	tūn mò le	720
 吞拿鱼	tūn ná yú	100
 屯堡人	tún pù rén	446
+囤起来	tún qǐ lái	513
 吞气症	tūn qì zhèng	243
 臀前线	tún qián xiàn	144
 吞日月	tūn rì yuè	302
@@ -613414,6 +613415,7 @@ sort: by_weight
 豚尾猴	tún wěi hóu	230
 屯卫军	tún wèi jūn	261
 吞武里	tūn wǔ lǐ	28
+囤物资	tún wù zī	342
 屯溪的	tún xī de	351
 屯溪话	tún xī huà	212
 屯溪路	tún xī lù	6
@@ -613429,6 +613431,7 @@ sort: by_weight
 吞咽了	tūn yàn le	711
 吞咽声	tūn yàn shēng	392
 吞咽时	tūn yàn shí	549
+囤一点	tún yì diǎn	405
 屯一点	tún yì diǎn	126
 吞一吞	tūn yì tūn	4
 臀痈病	tún yōng bìng	45
@@ -648935,6 +648938,7 @@ sort: by_weight
 吴院长	wú yuàn zhǎng	66
 武元直	wǔ yuán zhí	207
 五原子	wǔ yuán zǐ	171
+无原罪	wú yuán zuì	72
 五月吧	wǔ yuè ba	585
 五月八	wǔ yuè bā	205
 五月病	wǔ yuè bìng	414
@@ -696316,6 +696320,7 @@ sort: by_weight
 易反弹	yì fǎn tán	323
 壹番屋	yī fān wū	418
 已返校	yǐ fǎn xiào	13
+已翻修	yǐ fān xiū	104
 已翻译	yǐ fān yì	536
 已反映	yǐ fǎn yìng	468
 一番雨	yì fān yǔ	252
@@ -698087,6 +698092,7 @@ sort: by_weight
 已届满	yǐ jiè mǎn	396
 一姐妹	yī jiě mèi	576
 一姐们	yī jiě men	572
+已解密	yǐ jiě mì	261
 一节目	yì jié mù	724
 已接纳	yǐ jiē nà	364
 以节能	yǐ jié néng	576
@@ -700960,6 +700966,7 @@ sort: by_weight
 已三度	yǐ sān dù	342
 一三二	yī sān èr	9
 易散发	yì sàn fā	526
+易三方	yì sān fāng	49
 已三更	yǐ sān gēng	428
 一三九	yī sān jiǔ	896
 一三零	yī sān líng	6
@@ -701796,6 +701803,7 @@ sort: by_weight
 易斯顿	yì sī dùn	472
 一四二	yī sì èr	891
 一丝儿	yì sī ér	414
+易四方	yì sì fāng	16
 一丝风	yì sī fēng	53
 一丝光	yì sī guāng	801
 意思好	yì si hǎo	837
@@ -750683,6 +750691,7 @@ sort: by_weight
 重投入	zhòng tóu rù	22
 中投王	zhōng tóu wáng	288
 重头戏	zhòng tóu xì	3181
+中投系	zhōng tóu xì	104
 中投资	zhōng tóu zī	1143
 中图版	zhōng tú bǎn	162
 中途被	zhōng tú bèi	716
@@ -776085,8 +776094,8 @@ sort: by_weight
 把我逗得	bǎ wǒ dòu de	306
 把我都快	bǎ wǒ dōu kuài	189
 把我都能	bǎ wǒ dōu néng	4
-把我饿的	bǎ wǒ è de	230
-把我烦的	bǎ wǒ fán de	144
+把我饿得	bǎ wǒ è de	230
+把我烦得	bǎ wǒ fán de	144
 把我放了	bǎ wǒ fàng le	44
 把握方向	bǎ wò fāng xiàng	639
 把我房子	bǎ wǒ fáng zi	279
@@ -810878,7 +810887,6 @@ sort: by_weight
 不用登录	bú yòng dēng lù	356
 不用点灯	bú yòng diǎn dēng	212
 不用惦记	bú yòng diàn jì	468
-不用囤盐	bú yòng dùn yán	4
 不用多猜	bú yòng duō cāi	3
 不用多久	bú yòng duō jiǔ	182
 不用多说	bú yòng duō shuō	6654
@@ -810962,6 +810970,7 @@ sort: by_weight
 不用思考	bú yòng sī kǎo	652
 不用太多	bú yòng tài duō	814
 不用同轴	bú yòng tóng zhóu	45
+不用囤盐	bú yòng tún yán	4
 不用问好	bú yòng wèn hǎo	130
 不用我说	bú yòng wǒ shuō	900
 不用洗碗	bú yòng xǐ wǎn	464
@@ -855528,6 +855537,7 @@ sort: by_weight
 稻米食品	dào mǐ shí pǐn	144
 到绵阳了	dào mián yáng le	76
 岛民心态	dǎo mín xīn tài	238
+道明会士	dào míng huì shì	98
 盗名欺世	dào míng qī shì	162
 道明群礁	dào míng qún jiāo	248
 道明寺司	dào míng sì sī	320
@@ -863056,6 +863066,7 @@ sort: by_weight
 地主富农	dì zhǔ fù nóng	69
 地主阶级	dì zhǔ jiē jí	1736
 地主老财	dì zhǔ lǎo cái	129
+地主团练	dì zhǔ tuán liàn	26
 敌驻我扰	dí zhù wǒ rǎo	387
 抵住下巴	dǐ zhù xià ba	6
 抵住诱惑	dǐ zhù yòu huò	472
@@ -870207,6 +870218,7 @@ sort: by_weight
 动能减弱	dòng néng jiǎn ruò	720
 动能接续	dòng néng jiē xù	374
 动能均分	dòng néng jūn fēn	4
+动能向新	dòng néng xiàng xīn	27
 动能指标	dòng néng zhǐ biāo	572
 动能转换	dòng néng zhuǎn huàn	814
 懂你悲欢	dǒng nǐ bēi huān	252
@@ -877954,7 +877966,6 @@ sort: by_weight
 吨袋厂家	dūn dài chǎng jiā	45
 钝刀兜割	dùn dāo dōu gē	144
 钝刀杀人	dùn dāo shā rén	117
-囤地捂盘	dùn dì wǔ pán	117
 蹲点守候	dūn diǎn shǒu hòu	590
 蹲点指导	dūn diǎn zhǐ dǎo	234
 蹲点值守	dūn diǎn zhí shǒu	171
@@ -878001,7 +878012,6 @@ sort: by_weight
 敦煌遗书	dūn huáng yí shū	414
 敦煌之星	dūn huáng zhī xīng	117
 敦煌种业	dūn huáng zhǒng yè	558
-囤货居奇	dùn huò jū qí	279
 遁迹空门	dùn jì kōng mén	130
 遁迹埋名	dùn jì mái míng	45
 遁迹山林	dùn jì shān lín	194
@@ -878076,7 +878086,6 @@ sort: by_weight
 敦信金融	dūn xìn jīn róng	45
 盾形火山	dùn xíng huǒ shān	234
 钝学累功	dùn xué lèi gōng	50
-囤盐了吗	dùn yán le ma	45
 沌阳大道	dùn yáng dà dào	392
 沌阳大街	dùn yáng dà jiē	45
 炖羊肉汤	dùn yáng ròu tāng	333
@@ -899290,6 +899299,7 @@ sort: by_weight
 丰田花冠	fēng tián huā guān	670
 丰田皇冠	fēng tián huáng guān	698
 逢天晦芒	féng tiān huì máng	207
+奉天会战	fèng tiān huì zhàn	12
 丰田家族	fēng tián jiā zú	644
 奉天九里	fèng tiān jiǔ lǐ	4
 风恬浪静	fēng tián làng jìng	9
@@ -912045,6 +912055,7 @@ sort: by_weight
 高洁情怀	gāo jié qíng huái	207
 告诫人们	gào jiè rén men	616
 高阶设定	gāo jiē shè dìng	45
+告解圣事	gào jiě shèng shì	38
 高阶数据	gāo jiē shù jù	630
 高阶思维	gāo jiē sī wéi	378
 高阶玩法	gāo jiē wán fǎ	324
@@ -939681,7 +939692,6 @@ sort: by_weight
 海都医院	hǎi dū yī yuàn	45
 还堵着呢	hái dǔ zhe ne	171
 海顿公馆	hǎi dùn gōng guǎn	266
-海囤全球	hǎi dùn quán qiú	76
 海顿作品	hǎi dùn zuò pǐn	248
 还多巴适	hái duō bā shì	180
 还躲不起	hái duǒ bù qǐ	44
@@ -941434,6 +941444,7 @@ sort: by_weight
 海图制图	hǎi tú zhì tú	189
 还退不了	hái tuì bu le	342
 海豚酒吧	hǎi tún jiǔ bā	76
+海囤全球	hǎi tún quán qiú	76
 海豚刑警	hǎi tún xíng jǐng	180
 海豚有海	hǎi tún yǒu hǎi	22
 海坨山谷	hǎi tuó shān gǔ	99
@@ -957872,6 +957883,7 @@ sort: by_weight
 湖广行省	hú guǎng xíng shěng	31
 湖光岩风	hú guāng yán fēng	162
 湖光一色	hú guāng yí sè	76
+沪光引擎	hù guāng yǐn qíng	49
 湖光月色	hú guāng yuè sè	202
 湖光中街	hú guāng zhōng jiē	292
 弧光灼伤	hú guāng zhuó shāng	76
@@ -998897,6 +998909,7 @@ sort: by_weight
 结构相似	jié gòu xiāng sì	724
 结构详图	jié gòu xiáng tú	144
 结构响应	jié gòu xiǎng yìng	234
+结构向优	jié gòu xiàng yōu	18
 结构效度	jié gòu xiào dù	13
 结构形式	jié gòu xíng shì	389
 结构型式	jié gòu xíng shì	350
@@ -1001782,6 +1001795,7 @@ sort: by_weight
 锦城花园	jǐn chéng huā yuán	297
 金城花园	jīn chéng huā yuán	236
 金成花园	jīn chéng huā yuán	3
+金城会战	jīn chéng huì zhàn	22
 金城火锅	jīn chéng huǒ guō	130
 金诚集团	jīn chéng jí tuán	418
 金城集团	jīn chéng jí tuán	266
@@ -1015666,6 +1015680,7 @@ sort: by_weight
 就厉害了	jiù lì hai le	684
 就理解了	jiù lǐ jiě le	770
 九厘辽饷	jiǔ lí liáo xiǎng	76
+旧礼弥撒	jiù lǐ mí sā	38
 九里飘香	jiǔ lǐ piāo xiāng	180
 久历戎行	jiǔ lì róng háng	220
 九里山口	jiǔ lǐ shān kǒu	45
@@ -1046875,6 +1046890,7 @@ sort: by_weight
 礼义廉耻	lǐ yì lián chǐ	236
 利益联结	lì yì lián jié	576
 利益链接	lì yì liàn jiē	186
+礼仪流弊	lǐ yí liú bì	38
 礼仪漫谈	lǐ yí màn tán	486
 利益面前	lì yì miàn qián	770
 立意明确	lì yì míng què	526
@@ -1048328,7 +1048344,6 @@ sort: by_weight
 联化科技	lián huà kē jì	513
 连华科技	lián huá kē jì	38
 联华快客	lián huá kuài kè	238
-莲花路一	lián huā lù yī	144
 莲花泡子	lián huā pāo zǐ	76
 炼化企业	liàn huà qǐ yè	477
 连花清瘟	lián huā qīng wēn	1099
@@ -1049568,8 +1049583,6 @@ sort: by_weight
 连宵达旦	lián xiāo dá dàn	76
 连消带打	lián xiāo dài dǎ	387
 连宵风雨	lián xiāo fēng yǔ	76
-连小裤裤	lián xiǎo kù kù	162
-恋小嫩妹	liàn xiǎo nèn mèi	76
 莲心禅韵	lián xīn chán yùn	428
 联薪广场	lián xīn guǎng chǎng	153
 莲心胶囊	lián xīn jiāo náng	45
@@ -1049796,7 +1049809,6 @@ sort: by_weight
 联谊广场	lián yì guǎng chǎng	99
 联谊花园	lián yì huā yuán	50
 联谊会上	lián yì huì shàng	19
-联谊会一	lián yì huì yī	212
 联谊活动	lián yì huó dòng	151
 联谊驾校	lián yì jià xiào	76
 联谊交流	lián yì jiāo liú	333
@@ -1090180,6 +1090192,7 @@ sort: by_weight
 南茗佳人	nán míng jiā rén	616
 南明君主	nán míng jūn zhǔ	99
 南明离火	nán míng lí huǒ	297
+南明痛史	nán míng tòng shǐ	12
 男明星们	nán míng xīng men	446
 男明星中	nán míng xīng zhōng	338
 南明永历	nán míng yǒng lì	590
@@ -1128006,6 +1128019,7 @@ sort: by_weight
 清河水库	qīng hé shuǐ kù	261
 清河四小	qīng hé sì xiǎo	4
 清和天皇	qīng hé tiān huáng	454
+清荷条约	qīng hé tiáo yuē	32
 清河文苑	qīng hé wén yuàn	4
 请和我们	qǐng hé wǒ men	472
 清河五小	qīng hé wǔ xiǎo	45
@@ -1221070,6 +1221084,7 @@ sort: by_weight
 提起往事	tí qǐ wǎng shì	418
 提起兴趣	tí qǐ xìng qù	626
 提起再审	tí qǐ zài shěn	19
+涕泣之谷	tì qì zhī gǔ	17
 提起自诉	tí qǐ zì sù	364
 提前安排	tí qián ān pái	896
 提前拜年	tí qián bài nián	315
@@ -1229399,6 +1229414,7 @@ sort: by_weight
 同光三年	tóng guāng sān nián	418
 通广三星	tōng guǎng sān xīng	50
 通光线缆	tōng guāng xiàn lǎn	428
+同光中兴	tóng guāng zhōng xīng	151
 同归极乐	tóng guī jí lè	238
 同归殊途	tóng guī shū tú	117
 同轨同文	tóng guǐ tóng wén	45
@@ -1236242,6 +1236258,7 @@ sort: by_weight
 豚草皮炎	tún cǎo pí yán	45
 吞刀刮肠	tūn dāo guā cháng	45
 吞刀吐火	tūn dāo tǔ huǒ	162
+囤地捂盘	tún dì wǔ pán	117
 屯佃大桥	tún diàn dà qiáo	50
 氽肥肠儿	tǔn féi cháng ér	3
 屯蜂聚蚁	tún fēng jù yǐ	45
@@ -1236249,6 +1236266,7 @@ sort: by_weight
 吞佛童子	tūn fó tóng zǐ	270
 豚骨拉面	tún gǔ lā miàn	806
 屯河集团	tún hé jí tuán	50
+囤货居奇	tún huò jū qí	279
 臀肌粗隆	tún jī cū lóng	76
 囤积房源	tún jī fáng yuán	500
 臀肌腱膜	tún jī jiàn mó	45
@@ -1236332,6 +1236350,7 @@ sort: by_weight
 吞咽动作	tūn yàn dòng zuò	594
 吞咽反射	tūn yàn fǎn shè	392
 吞咽困难	tūn yàn kùn nan	550
+囤盐了吗	tún yán le ma	45
 吞咽中枢	tūn yàn zhōng shū	45
 暾欲谷碑	tūn yù gǔ bēi	230
 屯玉种业	tún yù zhǒng yè	76
@@ -1291923,6 +1291942,7 @@ sort: by_weight
 心里没我	xīn lǐ méi wǒ	346
 心里没有	xīn lǐ méi yǒu	367
 心里迷瞪	xīn lǐ mí dèng	45
+新礼弥撒	xīn lǐ mí sā	38
 心里面想	xīn lǐ miàn xiǎng	590
 心理描写	xīn lǐ miáo xiě	1105
 心里明白	xīn lǐ míng bai	694
@@ -1296052,6 +1296072,7 @@ sort: by_weight
 幸福的事	xìng fú de shì	1130
 幸福的糖	xìng fú de táng	153
 幸福的笑	xìng fú de xiào	855
+兴福电子	xīng fú diàn zǐ	144
 幸福二区	xìng fú èr qū	4
 幸福风景	xìng fú fēng jǐng	99
 幸福枫景	xìng fú fēng jǐng	42
@@ -1339261,7 +1339282,6 @@ sort: by_weight
 隐身戒指	yǐn shēn jiè zhǐ	171
 隐身可见	yǐn shēn kě jiàn	315
 隐身神符	yǐn shēn shén fú	99
-隐身术一	yǐn shēn shù yī	162
 寅申巳亥	yín shēn sì hài	396
 隐身涂层	yǐn shēn tú céng	194
 寅申相冲	yín shēn xiāng chōng	392
@@ -1345109,6 +1345129,7 @@ sort: by_weight
 永盛小区	yǒng shèng xiǎo qū	76
 永生小学	yǒng shēng xiǎo xué	76
 永生永世	yǒng shēng yǒng shì	163
+永生永王	yǒng shēng yǒng wáng	38
 永胜油茶	yǒng shèng yóu chá	99
 永盛娱乐	yǒng shèng yú lè	248
 永生之道	yǒng shēng zhī dào	153
@@ -1401461,6 +1401482,7 @@ sort: by_weight
 忠勇双全	zhōng yǒng shuāng quán	3
 中庸思想	zhōng yōng sī xiǎng	44
 忠勇为爱	zhōng yǒng wéi ài	76
+忠勇无双	zhōng yǒng wú shuāng	50
 忠勇勋章	zhōng yǒng xūn zhāng	189
 中庸之道	zhōng yōng zhī dào	493
 忠勇之家	zhōng yǒng zhī jiā	297
@@ -1410631,6 +1410653,7 @@ sort: by_weight
 自出一家	zì chū yì jiā	45
 淄川宾馆	zī chuān bīn guǎn	76
 子串长度	zǐ chuàn cháng dù	130
+姊川会战	zǐ chuān huì zhàn	10
 子串匹配	zǐ chuàn pǐ pèi	130
 淄川一中	zī chuān yī zhōng	4
 姊川之战	zǐ chuān zhī zhàn	328
@@ -1414652,7 +1414675,6 @@ sort: by_weight
 紫月季花	zǐ yuè jì huā	99
 子曰秋野	zǐ yuē qiū yě	369
 紫月圣君	zǐ yuè shèng jūn	189
-子月十一	zǐ yuè shí yī	76
 子曰诗云	zǐ yuē shī yún	25
 子曰网络	zǐ yuē wǎng luò	4
 紫云大道	zǐ yún dà dào	194
