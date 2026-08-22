@@ -4,7 +4,17 @@ import csv
 import shutil
 from typing import Dict, List, Optional
 
-CJK_PATTERN = re.compile(r'[〇\u3400-\u4DBF\u4E00-\u9FFF\U00020000-\U000323AF]')
+CJK_PATTERN = re.compile(
+    r'[〇\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF\U00020000-\U0003347F]'
+)
+
+# 非汉字到汉字的映射（数字等）
+NON_HAN_TO_HAN = {
+    '0': '零', '1': '一', '2': '二', '3': '三', '4': '四',
+    '5': '五', '6': '六', '7': '七', '8': '八', '9': '九',
+    # 可扩展英文字母等
+    # 'a': '诶', 'b': '比', ...
+}
 
 def tokenize_word(word: str) -> List[Dict[str, str]]:
     units = []
@@ -22,6 +32,13 @@ def tokenize_word(word: str) -> List[Dict[str, str]]:
     if buf:
         units.append({'type': 'en', 'text': ''.join(buf)})
     return units
+
+def get_aux_for_non_han(text: str, get_aux_fn) -> str:
+    """非汉字尝试映射到汉字，并获取辅助码"""
+    han = NON_HAN_TO_HAN.get(text)
+    if han:
+        return get_aux_fn(han)
+    return ''
 
 def get_alignment(units, segs, u_idx, s_idx, get_aux_fn):
     if u_idx == len(units) and s_idx == len(segs):
@@ -42,14 +59,29 @@ def get_alignment(units, segs, u_idx, s_idx, get_aux_fn):
             if current_seg_text == en_text:
                 res = get_alignment(units, segs, u_idx + 1, k + 1, get_aux_fn)
                 if res is not None:
-                    return [''] * (k - s_idx + 1) + res
+                    # 第一个段尝试获取辅助码，其余为空
+                    aux = get_aux_for_non_han(unit['text'], get_aux_fn)
+                    return [aux] + [''] * (k - s_idx) + res
         remaining_cn = sum(1 for u in units[u_idx+1:] if u['type'] == 'cn')
         max_consume = len(segs) - s_idx - remaining_cn
         for consume_len in range(max_consume, 0, -1):
             res = get_alignment(units, segs, u_idx + 1, s_idx + consume_len, get_aux_fn)
             if res is not None:
-                return [''] * consume_len + res
+                aux = get_aux_for_non_han(unit['text'], get_aux_fn)
+                return [aux] + [''] * (consume_len - 1) + res
         return None
+
+def get_han_chars(word: str) -> List[str]:
+    return [ch for ch in word if CJK_PATTERN.fullmatch(ch)]
+
+def build_aligned_aux(word: str, pinyins: List[str], get_aux_fn) -> Optional[List[str]]:
+    han_chars = get_han_chars(word)
+    # 新格式：拼音已经忽略非汉字，直接一一对应
+    if len(pinyins) == len(han_chars):
+        return [get_aux_fn(ch) for ch in han_chars]
+    # 兼容旧格式
+    units = tokenize_word(word)
+    return get_alignment(units, pinyins, 0, 0, get_aux_fn)
 
 def add_suffix_before_extensions(filename: str, suffix: str) -> str:
     if not suffix:
@@ -85,12 +117,10 @@ def parse_csv_all(csv_path: str):
                 cell = row.get(col_header, '')
                 if cell is None:
                     continue
-                # 辅助码：提取连续字母块，逗号连接
                 letters_blocks = re.findall(r'[a-zA-Z]+', cell)
                 aux_code = ','.join(block.lower() for block in letters_blocks)
                 if aux_code:
                     scheme_aux[scheme_name][han] = aux_code
-                # 拆分：原样保留（去首尾空白）
                 chaifen = cell.strip()
                 if chaifen:
                     scheme_chaifen[scheme_name][han] = chaifen
@@ -102,7 +132,7 @@ def write_chaifen_files(scheme_chaifen, custom_dir):
     os.makedirs(custom_dir, exist_ok=True)
     for scheme_name, char_map in scheme_chaifen.items():
         if scheme_name == "wubi":
-            continue          # 五笔拆分文件不生成
+            continue
         out_path = os.path.join(custom_dir, f"{scheme_name}_chaifen.txt")
         with open(out_path, 'w', encoding='utf-8', newline='\n') as f:
             for han, chaifen in char_map.items():
@@ -154,18 +184,17 @@ def process_dict_file(in_file, out_file, aux_map, sep=';'):
             fout.write(raw + '\n')
             continue
 
-        pinyins = col2.split(' ') if col2 else []
+        pinyins = col2.split() if col2 else []
 
         def get_aux(ch):
             return aux_map.get(ch, '')
 
-        units = tokenize_word(han)
-        aligned_aux = get_alignment(units, pinyins, 0, 0, get_aux)
+        aligned_aux = build_aligned_aux(han, pinyins, get_aux)
 
         if aligned_aux is None:
-            warn = f"# 警告: 拼音数与字数不匹配或无法对齐（{in_file}) => {raw}"
+            warn = f"# 警告: 拼音数与汉字数不匹配或无法对齐（{in_file}) => {raw}"
             print(warn)
-            fout.write(warn + '\n')
+            fout.write(raw + '\n')  # 保留原行，不跳过
             continue
 
         new_cols = []
@@ -198,11 +227,9 @@ def process_all_schemes(input_dir, out_root, scheme_aux, scheme_chaifen,
         "shyplus":  "pro-shyplus-fuzhu-dicts",
     }
 
-    # 1) 将拆分文件写入 custom/ 目录（供 shell 后续使用）
     custom_dir = os.path.join(out_root, "custom")
     write_chaifen_files(scheme_chaifen, custom_dir)
 
-    # 2) 收集需要处理的词库文件
     valid_files = []
     for entry in os.scandir(input_dir):
         if not entry.is_file():
@@ -215,7 +242,6 @@ def process_all_schemes(input_dir, out_root, scheme_aux, scheme_chaifen,
         print("输入目录内没有匹配的文件。")
         return
 
-    # 3) 为每个方案生成注入辅助码的词库
     for scheme_name, subdir in scheme_dir_map.items():
         aux_map = scheme_aux.get(scheme_name, {})
         out_dir = os.path.join(out_root, subdir)

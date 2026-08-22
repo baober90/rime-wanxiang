@@ -18,11 +18,10 @@ local s_upper = string.upper
 local t_sort = table.sort
 local type = type
 local tonumber = tonumber
-local DB_FORMAT_VERSION = "2"
+local DB_FORMAT_VERSION = "4"
 local MERGED_SCHEMA_IDS = {"wanxiang_pro", "wanxiang", "wanxiang_english", "wanxiang_t9", "wanxiang_t9i"}
--- 模块私有数据库池：同名数据库共享包装器和生命周期。
-local DB_POOL = {}
 local file_signature_cache = {}
+local build_task_cache = {}
 local RECORD_SEPARATOR = " \t"
 local VALUE_SEPARATOR = "\\t"
 local VALUE_SEPARATOR_LEN = #VALUE_SEPARATOR
@@ -229,6 +228,12 @@ end
 
 -- 合并 default.yaml 中已启用方案的数据任务，并生成固定的方案级表头特征。
 local function merge_build_tasks(ns)
+
+    if build_task_cache[ns] then
+        local cache = build_task_cache[ns]
+        return cache.merged, cache.signatures, cache.union_sig
+    end
+
     local groups = {}
     local signatures = {}
     local schema_ids = enabled_schema_ids()
@@ -247,6 +252,7 @@ local function merge_build_tasks(ns)
 
     local merged = {}
     local seen = {}
+
     for _, group in ipairs(groups) do
         for _, task in ipairs(group.tasks) do
             local key = task_signature(task)
@@ -257,7 +263,15 @@ local function merge_build_tasks(ns)
         end
     end
 
-    return merged, signatures, digest_parts(schema_ids)
+    local union_sig = digest_parts(schema_ids)
+
+    build_task_cache[ns] = {
+        merged = merged,
+        signatures = signatures,
+        union_sig = union_sig
+    }
+
+    return merged, signatures, union_sig
 end
 
 local function next_value(value, start)
@@ -281,6 +295,7 @@ local function parse_source_line(line)
     if s_find(value, "\t", 1, true) then return nil, nil end
     return key, value
 end
+
 
 local function fetch_aggregate(db, key)
     local prefix = key .. RECORD_SEPARATOR
@@ -345,19 +360,18 @@ local function erase_raw_record(db, raw_key)
 end
 
 -- 重建数据库：
--- 1. 普通任务逐行写入，完全不进入转换逻辑；
--- 2. 转换任务逐行转换并按最终 key 聚合；
--- 3. 所有转换任务读取完成后，每个最终 key 只写入一次。
+-- 1. 普通任务按最终数据库 key 逐行写入，避免把全部词库堆在 Lua 内存中；
+-- 2. 重复判定始终包含 prefix，不同模块前缀互不比较；
+-- 3. 转换任务仅按“同一 prefix + 原始 key”判重，并按最终 key 聚合碰撞候选；
+-- 4. 普通任务与转换任务无论加载先后，最终 key 冲突时都合并候选，不丢数据。
 local function rebuild(tasks, db)
     local written_db_keys = {}
     local seen_converted_keys = nil
     local converted_groups = nil
     local converted_order = nil
-    local duplicate_count = 0
-    local invalid_count = 0
 
     for _, task in ipairs(tasks) do
-        local prefix = task.prefix
+        local prefix = task.prefix or ""
         local conversion = task.conversion
         local seen_source_keys = nil
 
@@ -386,9 +400,7 @@ local function rebuild(tasks, db)
                         if conversion then
                             local original_key = key
 
-                            if seen_source_keys[original_key] then
-                                duplicate_count = duplicate_count + 1
-                            else
+                            if not seen_source_keys[original_key] then
                                 seen_source_keys[original_key] = true
                                 key = s_gsub(key, ".", conversion)
                                 value = append_preedit(
@@ -410,20 +422,16 @@ local function rebuild(tasks, db)
                             end
                         else
                             local db_key = prefix .. key
-                            local grouped = converted_groups
-                                and converted_groups[db_key]
 
-                            if written_db_keys[db_key] or grouped then
-                                duplicate_count = duplicate_count + 1
-                            elseif not update_aggregate(db, db_key, value) then
-                                close()
-                                return false
-                            else
+                            -- db_key 已包含 prefix；只有同模块同 key 才视为重复。
+                            if not written_db_keys[db_key] then
+                                if not update_aggregate(db, db_key, value) then
+                                    close()
+                                    return false
+                                end
                                 written_db_keys[db_key] = true
                             end
                         end
-                    else
-                        invalid_count = invalid_count + 1
                     end
                 end
             end
@@ -436,10 +444,9 @@ local function rebuild(tasks, db)
         for _, db_key in ipairs(converted_order) do
             local value = concat(converted_groups[db_key], VALUE_SEPARATOR)
 
+            -- 普通任务可能在转换任务之前或之后读取；统一在这里合并。
             if written_db_keys[db_key] then
-                local old_value, old_raw_key =
-                    fetch_aggregate(db, db_key)
-
+                local old_value, old_raw_key = fetch_aggregate(db, db_key)
                 if not old_value or not old_raw_key then return false end
 
                 value = old_value .. VALUE_SEPARATOR .. value
@@ -448,22 +455,9 @@ local function rebuild(tasks, db)
 
             if not update_aggregate(db, db_key, value) then return false end
             written_db_keys[db_key] = true
-        end
-    end
 
-    if log and log.warning then
-        if duplicate_count > 0 then
-            log.warning(s_format(
-                "super_replacer: 已跳过 %d 行重复源 key，仅保留第一次出现",
-                duplicate_count
-            ))
-        end
-
-        if invalid_count > 0 then
-            log.warning(s_format(
-                "super_replacer: 已跳过 %d 行无效数据，格式必须为 key<真实Tab>候选1\\t候选2",
-                invalid_count
-            ))
+            -- 写入后立即释放当前碰撞组，降低重建阶段的尾部占用。
+            converted_groups[db_key] = nil
         end
     end
 
@@ -523,34 +517,21 @@ local function connect_db(
     db_name, current_version, delimiter, tasks,
     union_sig, scheme_sigs, env_query_cache
 )
-    local entry = DB_POOL[db_name]
-    if entry then
-        if entry.db and entry.db:loaded() then
-            entry.refs = entry.refs + 1
-            return entry.db, false
-        end
-
-        DB_POOL[db_name] = nil
-    end
-
     local db = userdb.LevelDb(db_name)
     if not db then return nil end
 
-    local files_sig = generate_files_signature(tasks)
-
-    if db:open_read_only() then
-        if database_matches(
-            db, current_version, delimiter,
-            files_sig, union_sig, scheme_sigs
-        ) then
-            DB_POOL[db_name] = {db = db, refs = 1}
-            return db, false
-        end
-
-        db:close()
+    if not db:loaded() and not db:open() then
+        return nil
     end
 
-    if not db:open() then return nil end
+    local files_sig = generate_files_signature(tasks)
+
+    if database_matches(
+        db, current_version, delimiter,
+        files_sig, union_sig, scheme_sigs
+    ) then
+        return db, false
+    end
 
     local cleared
     if db.empty then
@@ -566,44 +547,21 @@ local function connect_db(
             files_sig, union_sig, scheme_sigs
         )
     then
-        db:close()
         return nil
     end
 
     clear_table(env_query_cache)
-
-    if log and log.info then
-        log.info("super_replacer: 联合配置数据已重载，固定表头特征已记录")
-    end
-
-    db:close()
-
-    if not db:open_read_only() then return nil end
-
-    DB_POOL[db_name] = {db = db, refs = 1}
     return db, true
 end
--- 释放当前组件引用，并在最后一个使用者退出时关闭数据库。
-local function release_db(env)
-    local db = env.db
-    local db_name = env.db_name
 
+-- 当前组件只释放 Lua 引用，不主动关闭可能被其他组件共享的底层数据库。
+local function release_db(env)
     env.db = nil
     env.db_name = nil
 
-    if not db or not db_name then return end
-
-    local entry = DB_POOL[db_name]
-    if not entry or entry.db ~= db then return end
-
-    entry.refs = entry.refs - 1
-    if entry.refs > 0 then return end
-
-    DB_POOL[db_name] = nil
+    -- DbAccessor 没有显式析构接口。所有局部访问器先置空，再执行一次
+    -- 完整垃圾回收，确保其先于所引用的 LevelDb 释放。
     collectgarbage()
-
-    if db:loaded() then db:close() end
-    entry.db = nil
 end
 
 local function fetch_fmm_bucket(db, prefix, stem, query_cache)
@@ -992,9 +950,9 @@ function M.func(input, env)
 
         for _, t in ipairs(active_rules) do
             local query_text = is_chain and current_text or cand.text
-            local query_key = t.prefix .. query_text
             local val
 
+            local query_key = t.prefix .. query_text
             val = fetch_exact_cached(db, query_key, query_cache)
 
             if not val and s_find(query_text, "%u") then
