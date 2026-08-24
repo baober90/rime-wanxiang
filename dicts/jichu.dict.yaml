@@ -40609,6 +40609,7 @@ sort: by_weight
 光宗	guāng zōng	138
 广宗	guǎng zōng	131
 光祖	guāng zǔ	107
+光阻	guāng zǔ	73
 贵啊	guì a	807
 鬼啊	guǐ a	226
 贵安	guì ān	1130
@@ -40792,6 +40793,7 @@ sort: by_weight
 柜姐	guì jiě	95
 鬼街	guǐ jiē	76
 鬼精	guǐ jīng	132
+硅晶	guī jīng	126
 归京	guī jīng	119
 贵精	guì jīng	107
 归经	guī jīng	96
@@ -106320,6 +106322,8 @@ sort: by_weight
 受难	shòu nàn	958
 首脑	shǒu nǎo	1036
 手脑	shǒu nǎo	720
+收呢	shōu ne	76
+手呢	shǒu ne	59
 收你	shōu nǐ	1318
 受你	shòu nǐ	904
 首年	shǒu nián	851
@@ -109404,11 +109408,11 @@ sort: by_weight
 私藏	sī cáng	1906
 饲草	sì cǎo	38
 四册	sì cè	763
-似曾	sì céng	1746
-四层	sì céng	1659
+四层	sì céng	1746
+似曾	sì céng	1659
 死叉	sǐ chā	977
-死缠	sǐ chán	405
-私产	sī chǎn	385
+私产	sī chǎn	405
+死缠	sǐ chán	385
 死产	sǐ chǎn	364
 四禅	sì chán	295
 四场	sì chǎng	992
@@ -180172,7 +180176,7 @@ sort: by_weight
 邦板牙	bāng bǎn yá	3
 帮帮俺	bāng bāng ǎn	288
 帮帮吧	bāng bāng ba	378
-棒棒棒	bàng bàng bàng	666
+棒棒棒	bàng bàng bàng	2666
 帮帮帮	bāng bāng bāng	460
 梆梆梆	bāng bāng bāng	234
 棒棒冰	bàng bàng bīng	423
@@ -180203,7 +180207,7 @@ sort: by_weight
 傍边儿	bàng biān ér	50
 帮别人	bāng bié rén	1784
 棓丙酯	bàng bǐng zhǐ	50
-棒不棒	bàng bú bàng	590
+棒不棒	bàng bú bàng	1590
 帮不帮	bāng bù bāng	429
 帮不到	bāng bú dào	693
 帮不了	bāng bù liǎo	851
@@ -195190,7 +195194,7 @@ sort: by_weight
 丙泊酚	bǐng bó fēn	490
 冰博克	bīng bó kè	315
 并不爱	bìng bú ài	855
-并不比	bìng bù bǐ	4569
+并不比	bìng bù bǐ	3569
 冰不冰	bīng bù bīng	9
 并不差	bìng bú chà	1674
 并不长	bìng bù cháng	553
@@ -198190,7 +198194,7 @@ sort: by_weight
 不剥皮	bù bō pí	482
 补补吧	bǔ bǔ ba	459
 不补办	bù bǔ bàn	364
-不不不	bù bù bù	2195
+不不不	bù bù bù	4195
 补不补	bǔ bù bǔ	464
 不补偿	bù bǔ cháng	428
 步步错	bù bù cuò	675
@@ -239291,7 +239295,8 @@ sort: by_weight
 大黄油	dà huáng yóu	304
 大黄鱼	dà huáng yú	217
 大荒原	dà huāng yuán	356
-大皇子	dà huáng zǐ	1058
+打晃子	dǎ huǎng zǐ	1058
+大皇子	dà huáng zǐ	320
 大会啊	dà huì a	400
 大会吧	dà huì ba	374
 大回报	dà huí bào	765
@@ -323715,6 +323720,8 @@ sort: by_weight
 光子学	guāng zǐ xué	590
 光资源	guāng zī yuán	742
 广宗寺	guǎng zōng sì	459
+光阻层	guāng zǔ céng	19
+光阻剂	guāng zǔ jì	52
 光嘴说	guāng zuǐ shuō	99
 光坐着	guāng zuò zhe	405
 跪安了	guì ān le	328
@@ -332961,6 +332968,7 @@ sort: by_weight
 好面子	hǎo miàn zi	688
 毫秒级	háo miǎo jí	462
 毫秒炉	háo miǎo lú	45
+好描述	hǎo miáo shù	92
 毫秒数	háo miǎo shù	9
 好苗子	hǎo miáo zi	878
 好民警	hǎo mín jǐng	544
@@ -377840,6 +377848,7 @@ sort: by_weight
 奸笑着	jiān xiào zhe	28
 简写本	jiǎn xiě běn	477
 简谐波	jiǎn xié bō	78
+简写成	jiǎn xiě chéng	37
 间歇的	jiàn xiē de	576
 间歇河	jiàn xiē hé	243
 间歇脉	jiàn xiē mài	153
@@ -915646,10 +915655,6 @@ sort: by_weight
 更加脆弱	gèng jiā cuì ruò	675
 更加大气	gèng jiā dà qì	706
 耿家大院	gěng jiā dà yuàn	50
-更加的大	gèng jiā de dà	482
-更加的高	gèng jiā de gāo	522
-更加的美	gèng jiā de měi	585
-更加的难	gèng jiā de nán	531
 更加地长	gèng jiā dì cháng	50
 更加定型	gèng jiā dìng xíng	333
 更加懂得	gèng jiā dǒng dé	151
@@ -980478,6 +980483,7 @@ sort: by_weight
 激子凝聚	jī zǐ níng jù	4
 季子然问	jì zǐ rán wèn	144
 极紫外光	jí zǐ wài guāng	428
+极紫外线	jí zǐ wài xiàn	50
 吉兹亚税	jí zī yà shuì	302
 集字有礼	jí zì yǒu lǐ	45
 集资诈骗	jí zī zhà piàn	855
@@ -1072721,6 +1072727,7 @@ sort: by_weight
 朦胧诗派	méng lóng shī pài	374
 朦胧岁月	méng lóng suì yuè	76
 朦胧一生	méng lóng yì shēng	45
+梦龙乐队	mèng lóng yuè duì	37
 朦胧月光	méng lóng yuè guāng	6
 朦胧月色	méng lóng yuè sè	346
 猛龙主场	měng lóng zhǔ chǎng	315
@@ -1227127,6 +1227134,7 @@ sort: by_weight
 同体慈悲	tóng tǐ cí bēi	76
 同体大悲	tóng tǐ dà bēi	414
 酮替芬片	tóng tì fēn piàn	194
+同题共答	tóng tí gòng dá	65
 筒体结构	tǒng tǐ jié gòu	243
 铜提梁壶	tóng tí liáng hú	50
 同体三宝	tóng tǐ sān bǎo	4
@@ -1354870,10 +1354878,7 @@ sort: by_weight
 远的距离	yuǎn de jù lí	1094
 圆的面积	yuán de miàn jī	724
 圆的切线	yuán de qiē xiàn	490
-员的权利	yuán de quán lì	576
-员的条件	yuán de tiáo jiàn	531
 圆的硬币	yuán de yìng bì	202
-员的责任	yuán de zé rèn	801
 圆的直径	yuán de zhí jìng	603
 圆的周长	yuán de zhōu cháng	44
 原地爆炸	yuán dì bào zhà	703

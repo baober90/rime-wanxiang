@@ -1,5 +1,33 @@
 # Changelog
 
+## [17.5.8](https://github.com/amzxyz/rime-wanxiang/compare/v17.5.7...v17.5.8) (2026-08-23)
+
+
+### 📚 词库更新
+
+* 词库中混入罗培干扰素α-2b一词，b编码就是b，进而引发了b相关的简码塌陷 ([7de46a7](https://github.com/amzxyz/rime-wanxiang/commit/7de46a78b9047e0a5bbc2e664662053b16774853))
+* 词库调整 ([263935f](https://github.com/amzxyz/rime-wanxiang/commit/263935f8650f40f7a87e997a5ffe456858383aa6))
+
+
+### 🐛 Bug 修复
+
+* 移除按键事件中持续的小步gc ([5876960](https://github.com/amzxyz/rime-wanxiang/commit/5876960ac47f91512674f4aefa358bca664a5784))
+* 缓存前缀 ([7605a7f](https://github.com/amzxyz/rime-wanxiang/commit/7605a7f8ba4de838de1a2f7f41ac69014b1bb332))
+
+## [17.5.7](https://github.com/amzxyz/rime-wanxiang/compare/v17.5.6...v17.5.7) (2026-08-23)
+
+
+### 📚 词库更新
+
+* 词库调整 ([47c36c4](https://github.com/amzxyz/rime-wanxiang/commit/47c36c4ee64a33c8e051533f5beca2a7d6881e7c))
+* 词库调整 ([c785e4a](https://github.com/amzxyz/rime-wanxiang/commit/c785e4a66ece2b48d99766a81368175b9c2ffb43))
+* 词库调整 ([792e9c0](https://github.com/amzxyz/rime-wanxiang/commit/792e9c0967dd1dc08e4faa4604e8c14b69426b27))
+
+
+### 🐛 Bug 修复
+
+* 变更正则 ([d44e275](https://github.com/amzxyz/rime-wanxiang/commit/d44e2756be77f126b50e742ff18189e19287aca0))
+
 ## [17.5.6](https://github.com/amzxyz/rime-wanxiang/compare/v17.5.5...v17.5.6) (2026-08-22)
 
 
